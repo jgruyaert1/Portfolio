@@ -1,0 +1,1775 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="JEGR Portfolio">
+<meta name="theme-color" content="#0d1117">
+<link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMGQxMTE3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzFlMjUzNSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzNiODJmNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMyZGQ0YmYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjYWNjZW50KSIgc3Ryb2tlLXdpZHRoPSIxMiIgb3BhY2l0eT0iMC40Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNjAsMzQwIDE0MCwyNjAgMjIwLDMwMCAzMTAsMTgwIDQyMCwyMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNhY2NlbnQpIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuMjUiLz4KICA8dGV4dCB4PSIyNTYiIHk9IjMwMCIgZm9udC1mYW1pbHk9IkFyaWFsIEJsYWNrLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIxNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSItNiIgZmlsbD0idXJsKCNhY2NlbnQpIj5KRUdSPC90ZXh0PgogIDxyZWN0IHg9Ijk2IiB5PSIzMjgiIHdpZHRoPSIzMjAiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9InVybCgjYWNjZW50KSIgb3BhY2l0eT0iMC41Ii8+Cjwvc3ZnPg==">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYmciIHgxPSIwJSIgeTE9IjAlIiB4Mj0iMTAwJSIgeTI9IjEwMCUiPgogICAgICA8c3RvcCBvZmZzZXQ9IjAlIiBzdHlsZT0ic3RvcC1jb2xvcjojMGQxMTE3Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3R5bGU9InN0b3AtY29sb3I6IzFlMjUzNSIvPgogICAgPC9saW5lYXJHcmFkaWVudD4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iYWNjZW50IiB4MT0iMCUiIHkxPSIwJSIgeDI9IjEwMCUiIHkyPSIxMDAlIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3R5bGU9InN0b3AtY29sb3I6IzNiODJmNiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0eWxlPSJzdG9wLWNvbG9yOiMyZGQ0YmYiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgPC9kZWZzPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJ1cmwoI2JnKSIvPgogIDxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTEwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjYWNjZW50KSIgc3Ryb2tlLXdpZHRoPSIxMiIgb3BhY2l0eT0iMC40Ii8+CiAgPHBvbHlsaW5lIHBvaW50cz0iNjAsMzQwIDE0MCwyNjAgMjIwLDMwMCAzMTAsMTgwIDQyMCwyMDAiIGZpbGw9Im5vbmUiIHN0cm9rZT0idXJsKCNhY2NlbnQpIiBzdHJva2Utd2lkdGg9IjE0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIG9wYWNpdHk9IjAuMjUiLz4KICA8dGV4dCB4PSIyNTYiIHk9IjMwMCIgZm9udC1mYW1pbHk9IkFyaWFsIEJsYWNrLCBBcmlhbCwgc2Fucy1zZXJpZiIgZm9udC13ZWlnaHQ9IjkwMCIgZm9udC1zaXplPSIxNjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGxldHRlci1zcGFjaW5nPSItNiIgZmlsbD0idXJsKCNhY2NlbnQpIj5KRUdSPC90ZXh0PgogIDxyZWN0IHg9Ijk2IiB5PSIzMjgiIHdpZHRoPSIzMjAiIGhlaWdodD0iNiIgcng9IjMiIGZpbGw9InVybCgjYWNjZW50KSIgb3BhY2l0eT0iMC41Ii8+Cjwvc3ZnPg==">
+<title>Portfolio · JEGR</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1117;--surf:#161b26;--surf2:#1e2535;
+  --border:rgba(255,255,255,0.06);--text:#dce4f0;--muted:#7a8699;--faint:#1e2a3a;
+  --blue:#3b82f6;--blue-d:rgba(59,130,246,0.13);
+  --teal:#2dd4bf;--green:#22c55e;--green-d:rgba(34,197,94,0.13);
+  --red:#ef4444;--red-d:rgba(239,68,68,0.13);
+  --amber:#f59e0b;--purple:#a78bfa;--purple-d:rgba(167,139,250,0.13);
+  --r:10px;--font:'Outfit',sans-serif;--mono:'JetBrains Mono',monospace;
+  --header-bg:rgba(13,17,23,.95);
+}
+body.light{
+  --bg:#f0f4f8;--surf:#ffffff;--surf2:#e8edf3;
+  --border:rgba(0,0,0,0.08);--text:#1a2233;--muted:#6b7a94;--faint:#dce6f0;
+  --blue:#2563eb;--blue-d:rgba(37,99,235,0.10);
+  --teal:#0d9488;--green:#16a34a;--green-d:rgba(22,163,74,0.10);
+  --red:#dc2626;--red-d:rgba(220,38,38,0.10);
+  --amber:#d97706;--purple:#7c3aed;--purple-d:rgba(124,58,237,0.10);
+  --header-bg:rgba(240,244,248,.96);
+}
+/* theme toggle button */
+#theme-toggle{display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:8px;border:1px solid var(--border);background:var(--surf2);cursor:pointer;transition:all .15s;flex-shrink:0;color:var(--muted)}
+#theme-toggle:hover{border-color:var(--blue);color:var(--blue)}
+#theme-toggle svg{pointer-events:none;transition:transform .3s ease}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:15px}
+body{background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.5;min-height:100vh}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:100;background:var(--header-bg);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 28px;height:58px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-size:1rem;font-weight:700;letter-spacing:-.01em;white-space:nowrap;flex-shrink:0}.logo em{color:var(--blue);font-style:normal}
+.nav-tabs{display:flex;align-items:center;gap:3px;overflow-x:auto}
+.ntab{display:flex;align-items:center;gap:5px;padding:6px 12px;border-radius:7px;font-size:.76rem;font-weight:600;cursor:pointer;border:1px solid transparent;background:transparent;color:var(--muted);transition:all .15s;font-family:var(--font);white-space:nowrap;flex-shrink:0}
+.ntab:hover{color:var(--text);background:rgba(255,255,255,.05)}
+.ntab.active{background:var(--blue-d);border-color:rgba(59,130,246,.35);color:var(--blue)}
+.header-right{display:flex;align-items:center;gap:8px;flex-shrink:0}
+#last-updated{font-family:var(--mono);font-size:.66rem;color:var(--muted);white-space:nowrap}
+#lang-select{background:var(--surf2);border:1px solid var(--border);border-radius:7px;padding:5px 8px;color:var(--muted);font-size:.74rem;font-family:var(--font);cursor:pointer;transition:all .15s}
+#lang-select:hover{border-color:var(--blue);color:var(--text)}
+#upload-btn{display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:7px;background:var(--blue-d);border:1px solid rgba(59,130,246,.3);color:var(--blue);font-size:.76rem;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--font);white-space:nowrap}
+#upload-btn:hover{background:rgba(59,130,246,.22);border-color:var(--blue)}
+#file-input{display:none}
+
+main{max-width:1440px;margin:0 auto;padding:28px 32px 48px}
+
+/* WELCOME */
+#welcome{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:72vh;gap:20px;text-align:center}
+#welcome h1{font-size:2.4rem;font-weight:800;letter-spacing:-.03em}
+#welcome h1 span{color:var(--blue)}
+#welcome-sub{color:var(--muted);max-width:420px;font-size:.95rem}
+#drop-big{cursor:pointer;border:1.5px dashed rgba(59,130,246,.4);border-radius:16px;padding:40px 64px;transition:all .2s;background:var(--blue-d)}
+#drop-big:hover{border-color:var(--blue);background:rgba(59,130,246,.2);transform:translateY(-2px)}
+#drop-big svg{display:block;margin:0 auto 12px;stroke:var(--blue)}
+#drop-big-text{font-size:.85rem;color:var(--blue);font-weight:500}
+/* language picker on welcome */
+.lang-picker{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.lang-btn{padding:7px 16px;border-radius:8px;border:1px solid var(--border);background:var(--surf);color:var(--muted);font-size:.82rem;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--font)}
+.lang-btn:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-d)}
+.lang-btn.active{border-color:var(--blue);color:var(--blue);background:var(--blue-d)}
+
+/* VIEWS */
+#view-overview,#view-geo,#view-sim,#view-trades,#view-watchlist{display:none}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.anim{animation:up .38s ease both}
+
+/* KPI ROW */
+.kpi-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:18px}
+.kpi::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;border-radius:var(--r) var(--r) 0 0}
+.kpi.k-blue::after{background:var(--blue)}.kpi.k-teal::after{background:var(--teal)}
+.kpi.k-green::after{background:var(--green)}.kpi.k-red::after{background:var(--red)}
+.kpi.k-amber::after{background:var(--amber)}.kpi.k-purple::after{background:var(--purple)}
+.kpi-label{font-size:.7rem;color:var(--muted);font-weight:500;margin-bottom:8px;letter-spacing:.02em}
+.kpi-value{font-size:1.55rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.kpi-value.blue{color:var(--blue)}.kpi-value.teal{color:var(--teal)}.kpi-value.green{color:var(--green)}
+.kpi-value.red{color:var(--red)}.kpi-value.amber{color:var(--amber)}.kpi-value.purple{color:var(--purple)}
+.kpi-sub{font-size:.7rem;color:var(--muted);margin-top:5px}
+
+/* CARDS */
+.card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:rgba(59,130,246,.25);box-shadow:0 0 0 1px rgba(59,130,246,.08),0 8px 32px rgba(0,0,0,.18)}
+.kpi{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;position:relative;overflow:hidden;transition:border-color .2s,box-shadow .2s,transform .2s}
+.kpi:hover{border-color:rgba(59,130,246,.3);box-shadow:0 0 0 1px rgba(59,130,246,.1),0 8px 24px rgba(0,0,0,.15);transform:translateY(-2px)}
+/* P&L heatmap cells */
+.pnl-heat-pos{background:rgba(34,197,94,.10);border-radius:4px;padding:1px 4px}
+.pnl-heat-neg{background:rgba(239,68,68,.10);border-radius:4px;padding:1px 4px}
+.pnl-heat-pos-strong{background:rgba(34,197,94,.22);border-radius:4px;padding:1px 4px}
+.pnl-heat-neg-strong{background:rgba(239,68,68,.22);border-radius:4px;padding:1px 4px}
+/* confetti canvas */
+#confetti-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;opacity:0;transition:opacity .5s}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+.card-title{font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+
+/* OVERVIEW */
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-bottom:18px}
+.donut-wrap{display:flex;align-items:center;gap:18px}
+.leg{display:flex;flex-direction:column;gap:7px;flex:1;overflow:hidden}
+.leg-row{display:flex;align-items:center;gap:7px;min-width:0}
+.leg-dot{width:8px;height:8px;border-radius:2px;flex-shrink:0}
+.leg-name{flex:1;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.72rem}
+.leg-pct{font-family:var(--mono);font-size:.67rem;color:var(--muted);flex-shrink:0}
+.val-rows{display:flex;flex-direction:column;gap:13px}
+.val-row-item{display:flex;flex-direction:column;gap:5px}
+.val-row-hd{display:flex;justify-content:space-between;align-items:center}
+.val-row-name{font-size:.77rem;font-weight:500}
+.val-row-cnt{font-family:var(--mono);font-size:.67rem;color:var(--muted)}
+.val-track{height:5px;background:var(--surf2);border-radius:99px;overflow:hidden}
+.val-fill{height:100%;border-radius:99px;transition:width .9s cubic-bezier(.4,0,.2,1)}
+#hist-canvas{display:block;width:100%}
+.alloc-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;margin-bottom:18px}
+.alloc-strip{display:flex;height:26px;border-radius:7px;overflow:hidden;width:100%;margin-bottom:11px}
+.alloc-seg{height:100%;cursor:default;transition:filter .15s}
+.alloc-seg:hover{filter:brightness(1.3)}
+.alloc-tags{display:flex;flex-wrap:wrap;gap:8px}
+.alloc-tag{display:flex;align-items:center;gap:5px;font-size:.7rem;color:var(--muted)}
+.alloc-tag-sq{width:7px;height:7px;border-radius:2px}
+
+/* TABLE */
+.table-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-bottom:18px}
+.table-head{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;border-bottom:1px solid var(--border);flex-wrap:wrap;gap:8px}
+.table-head-title{font-size:.85rem;font-weight:700}
+.badge{display:inline-block;padding:2px 8px;border-radius:5px;font-size:.65rem;font-weight:600;background:var(--blue-d);color:var(--blue);margin-left:6px}
+.filters{display:flex;gap:5px;flex-wrap:wrap}
+.ftab{padding:4px 11px;border-radius:6px;font-size:.72rem;font-weight:600;cursor:pointer;border:1px solid var(--border);background:transparent;color:var(--muted);transition:all .15s;font-family:var(--font)}
+.ftab:hover,.ftab.on{background:var(--blue-d);border-color:rgba(59,130,246,.4);color:var(--blue)}
+.tbl-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+thead th{text-align:left;padding:9px 13px;font-size:.65rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);cursor:pointer;white-space:nowrap;user-select:none}
+thead th:hover{color:var(--blue)}
+tbody td{padding:8px 13px;font-size:.78rem;border-bottom:1px solid rgba(255,255,255,.025);white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover td{background:rgba(255,255,255,.018)}
+.ticker-cell{display:flex;align-items:center;gap:8px}
+.t-ico{width:26px;height:26px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:.56rem;font-weight:800;flex-shrink:0}
+.t-sym{font-family:var(--mono);font-size:.74rem;font-weight:600}
+.t-ind{font-size:.63rem;color:var(--muted)}
+.mono{font-family:var(--mono);font-size:.73rem}
+.pos{color:var(--green)}.neg{color:var(--red)}.neu{color:var(--muted)}
+.v-badge{display:inline-block;padding:2px 7px;border-radius:5px;font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.v-over{background:var(--red-d);color:var(--red)}.v-fair{background:var(--blue-d);color:var(--blue)}
+.v-under{background:var(--green-d);color:var(--green)}.v-na{background:var(--surf2);color:var(--muted)}
+.bottom-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.perf-list{display:flex;flex-direction:column;gap:7px}
+.perf-row{display:flex;align-items:center;gap:9px;padding:8px 11px;border-radius:8px;background:var(--surf2);border:1px solid var(--border)}
+.perf-rank{font-family:var(--mono);font-size:.62rem;color:var(--muted);width:18px}
+.perf-ico{width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:800;flex-shrink:0}
+.perf-sym{font-family:var(--mono);font-size:.73rem;font-weight:600;flex:1}
+.perf-eur{font-size:.7rem;color:var(--muted)}
+
+/* GEO */
+.geo-layout{display:grid;grid-template-columns:1fr 310px;gap:16px;margin-bottom:18px}
+.map-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;overflow:hidden}
+#map-svg{width:100%;display:block;border-radius:6px;background:#0a1628}
+#map-svg .country{fill:var(--faint);stroke:#0d1117;stroke-width:.3;transition:fill .2s,filter .15s;cursor:default}
+#map-svg .country.has-data{cursor:pointer}
+#map-svg .country.has-data:hover{filter:brightness(1.4)}
+#map-svg .country.selected{stroke:#dce4f0;stroke-width:1.2}
+.map-legend-row{display:flex;align-items:center;gap:8px;margin-top:12px}
+.legend-grad{height:7px;flex:1;border-radius:99px;background:linear-gradient(to right,#1a3a6b,#1d4ed8,#3b82f6,#93c5fd)}
+.legend-lbl{font-family:var(--mono);font-size:.65rem;color:var(--muted)}
+.map-loading{display:flex;align-items:center;justify-content:center;height:280px;color:var(--muted);font-size:.84rem;gap:10px}
+.spin{width:18px;height:18px;border:2px solid var(--faint);border-top-color:var(--blue);border-radius:50%;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#tooltip{position:fixed;z-index:200;pointer-events:none;background:rgba(10,14,22,.97);border:1px solid rgba(59,130,246,.3);border-radius:10px;padding:12px 14px;min-width:195px;backdrop-filter:blur(12px);display:none;box-shadow:0 8px 32px rgba(0,0,0,.4)}
+.tt-country{font-size:.84rem;font-weight:700;margin-bottom:5px}
+.tt-pct{font-family:var(--mono);font-size:.96rem;font-weight:600;color:var(--blue);margin-bottom:8px}
+.tt-rows{display:flex;flex-direction:column;gap:4px}
+.tt-row{display:flex;justify-content:space-between;gap:14px;font-size:.71rem}
+.tt-sym{font-family:var(--mono);font-weight:600}.tt-eur{color:var(--muted)}
+.geo-sidebar{display:flex;flex-direction:column;gap:12px}
+.country-list{display:flex;flex-direction:column;gap:6px;max-height:380px;overflow-y:auto}
+.ci{padding:9px 11px;border-radius:8px;background:var(--surf2);border:1px solid var(--border);cursor:pointer;transition:all .15s}
+.ci:hover,.ci.active{background:rgba(59,130,246,.1);border-color:rgba(59,130,246,.3)}
+.ci-top{display:flex;align-items:center;gap:8px;margin-bottom:5px}
+.ci-flag{font-size:.95rem}.ci-name{font-weight:600;font-size:.8rem;flex:1}
+.ci-pct{font-family:var(--mono);font-size:.76rem;color:var(--blue);font-weight:600}
+.ci-bar{height:4px;background:var(--faint);border-radius:99px;overflow:hidden;margin-bottom:5px}
+.ci-fill{height:100%;border-radius:99px;background:var(--blue);transition:width .6s cubic-bezier(.4,0,.2,1)}
+.ci-ticks{display:flex;flex-wrap:wrap;gap:4px}
+.ci-tick{font-family:var(--mono);font-size:.6rem;font-weight:600;padding:1px 6px;border-radius:4px;background:var(--blue-d);color:var(--blue)}
+#dp{display:none}
+.dp-flag-name{font-size:1.05rem;font-weight:800;margin-bottom:4px}
+.dp-pct{font-family:var(--mono);font-size:1.8rem;font-weight:800;color:var(--blue);line-height:1;margin-bottom:12px}
+.dp-rows{display:flex;flex-direction:column;gap:6px}
+.dp-row{display:flex;align-items:center;justify-content:space-between;padding:7px 10px;border-radius:8px;background:var(--surf2)}
+.dp-sym{font-family:var(--mono);font-size:.78rem;font-weight:600}
+.dp-val{font-size:.75rem;color:var(--muted)}
+.dp-ret{font-family:var(--mono);font-size:.73rem;font-weight:600}
+
+/* SIMULATOR */
+.sim-header-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.sim-layout{display:grid;grid-template-columns:1fr 320px;gap:16px;margin-bottom:18px}
+.target-input{background:var(--surf2);border:1px solid var(--border);border-radius:6px;padding:5px 9px;font-family:var(--mono);font-size:.76rem;color:var(--text);width:96px;transition:border-color .15s}
+.target-input:focus{outline:none;border-color:var(--blue)}
+.upside-bar-wrap{display:flex;align-items:center;gap:7px}
+.upside-bar-track{flex:1;height:5px;background:var(--surf2);border-radius:99px;overflow:hidden;min-width:50px}
+.upside-bar-fill{height:100%;border-radius:99px;transition:width .4s ease}
+.sim-total-card{background:linear-gradient(135deg,rgba(59,130,246,.15),rgba(45,212,191,.08));border:1px solid rgba(59,130,246,.25);border-radius:var(--r);padding:20px}
+.sim-total-label{font-size:.7rem;color:var(--muted);font-weight:500;margin-bottom:6px;text-transform:uppercase;letter-spacing:.07em}
+.sim-total-val{font-size:2rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.sim-total-sub{font-size:.73rem;color:var(--muted);margin-top:6px}
+.sim-top-list{display:flex;flex-direction:column;gap:6px}
+.sim-top-row{display:flex;align-items:center;gap:9px;padding:7px 11px;border-radius:8px;background:var(--surf2);border:1px solid var(--border)}
+.sim-top-sym{font-family:var(--mono);font-size:.74rem;font-weight:700;flex:1}
+
+/* TRADES */
+.trades-layout{display:grid;grid-template-columns:1fr 300px;gap:16px;margin-bottom:18px}
+.trade-form{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;margin-bottom:14px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-bottom:13px}
+.form-group{display:flex;flex-direction:column;gap:5px}
+.form-label{font-size:.67rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.form-input{background:var(--surf2);border:1px solid var(--border);border-radius:7px;padding:8px 11px;font-family:var(--mono);font-size:.78rem;color:var(--text);transition:border-color .15s;width:100%}
+.form-input:focus{outline:none;border-color:var(--blue)}
+.form-input::placeholder{color:var(--faint)}
+.form-actions{display:flex;gap:8px}
+.btn-primary{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;padding:9px;border-radius:8px;background:var(--green);border:none;color:#000;font-size:.8rem;font-weight:700;cursor:pointer;transition:all .15s;font-family:var(--font)}
+.btn-primary:hover{background:#16a34a}
+.btn-secondary{padding:9px 14px;border-radius:8px;background:transparent;border:1px solid var(--border);color:var(--muted);font-size:.78rem;font-weight:600;cursor:pointer;transition:all .15s;font-family:var(--font)}
+.btn-secondary:hover{border-color:var(--red);color:var(--red)}
+.trades-table-card{background:var(--surf);border:1px solid var(--border);border-radius:var(--r);overflow:hidden}
+.trades-table{width:100%;border-collapse:collapse}
+.trades-table thead th{text-align:left;padding:8px 12px;font-size:.63rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);white-space:nowrap}
+.trades-table tbody td{padding:8px 12px;font-size:.78rem;border-bottom:1px solid rgba(255,255,255,.025);white-space:nowrap}
+.trades-table tbody tr:last-child td{border-bottom:none}
+.trades-table tbody tr:hover td{background:rgba(255,255,255,.018)}
+.del-btn{background:transparent;border:none;color:var(--faint);cursor:pointer;padding:3px 7px;border-radius:5px;font-size:.78rem;transition:all .15s}
+.del-btn:hover{color:var(--red);background:var(--red-d)}
+.trades-sidebar{display:flex;flex-direction:column;gap:11px}
+.ts-total-card{background:linear-gradient(135deg,rgba(34,197,94,.12),rgba(45,212,191,.06));border:1px solid rgba(34,197,94,.2);border-radius:var(--r);padding:18px 20px}
+.ts-total-label{font-size:.67rem;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
+.ts-total-val{font-size:1.9rem;font-weight:800;letter-spacing:-.03em;line-height:1}
+.ts-total-sub{font-size:.7rem;color:var(--muted);margin-top:5px}
+.ts-list{display:flex;flex-direction:column;gap:6px}
+.ts-row{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:8px;background:var(--surf2)}
+.ts-sym{font-family:var(--mono);font-size:.73rem;font-weight:700;flex:1}
+.ts-detail{font-size:.69rem;color:var(--muted)}
+.empty-state{text-align:center;padding:40px 20px;color:var(--muted);font-size:.83rem;line-height:1.7}
+.empty-state svg{display:block;margin:0 auto 12px;opacity:.25;stroke:var(--muted)}
+
+/* clear btn */
+.clear-btn{font-size:.68rem;color:var(--muted);background:transparent;border:1px solid var(--border);border-radius:6px;padding:3px 9px;cursor:pointer;font-family:var(--font);transition:all .15s}
+.clear-btn:hover{color:var(--red);border-color:var(--red)}
+
+
+
+::-webkit-scrollbar{width:4px;height:4px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:var(--surf2);border-radius:2px}
+
+@media(max-width:1100px){
+  .kpi-row,.sim-header-row{grid-template-columns:repeat(3,1fr)}
+  .grid-3,.sim-layout,.geo-layout,.trades-layout{grid-template-columns:1fr}
+}
+
+/* ── TABLET ── */
+@media(max-width:768px){
+  main{padding:12px 14px 100px}
+  header{padding:0 14px;height:52px}
+  .logo{font-size:1rem}
+  /* Hide top nav on mobile — replaced by bottom bar */
+  #nav-tabs{display:none!important}
+  /* Hide sync label on small screens */
+  #sync-lbl{display:none}
+  #sync-btn{padding:6px 8px}
+  #upload-lbl{display:none}
+  #upload-btn{padding:6px 8px}
+  .kpi-row,.sim-header-row{grid-template-columns:repeat(2,1fr);gap:8px}
+  .kpi{padding:14px 14px}
+  .kpi-value{font-size:1.5rem}
+  .grid-3,.bottom-row,.sim-layout,.geo-layout,.trades-layout{grid-template-columns:1fr}
+  .card{padding:14px 14px}
+  /* Tables: horizontal scroll */
+  .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  table{min-width:600px}
+  /* Welcome screen */
+  #welcome{padding:32px 20px}
+  #welcome h1{font-size:2rem}
+  #drop-big{padding:28px 20px}
+  /* Form grid: single column on mobile */
+  .form-grid{grid-template-columns:1fr!important}
+  .form-group[style*="grid-column"]{grid-column:1!important}
+  /* Header right buttons */
+  .header-right{gap:6px}
+  #theme-toggle{width:28px;height:28px}
+}
+
+/* ── MOBILE ── */
+@media(max-width:480px){
+  main{padding:10px 10px 100px}
+  .kpi-row{grid-template-columns:repeat(2,1fr);gap:7px}
+  .kpi{padding:12px 12px}
+  .kpi-label{font-size:.6rem}
+  .kpi-value{font-size:1.35rem}
+  .kpi-sub{font-size:.62rem}
+  .card-title{font-size:.72rem}
+  .form-input{font-size:16px!important} /* Prevent iOS zoom on focus */
+}
+
+/* ── BOTTOM TAB BAR (mobile only) ── */
+#mobile-tabs{
+  display:none;
+  position:fixed;bottom:0;left:0;right:0;
+  background:var(--surf);
+  border-top:1px solid var(--border);
+  padding:6px 4px calc(6px + env(safe-area-inset-bottom));
+  z-index:200;
+  backdrop-filter:blur(20px);
+  -webkit-backdrop-filter:blur(20px);
+}
+#mobile-tabs .mtab{
+  flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;
+  padding:6px 4px;border:none;background:transparent;
+  color:var(--muted);font-size:.58rem;font-family:var(--font);font-weight:600;
+  cursor:pointer;border-radius:10px;transition:all .15s;
+  text-transform:uppercase;letter-spacing:.04em;
+}
+#mobile-tabs .mtab svg{transition:all .15s}
+#mobile-tabs .mtab.active{color:var(--blue)}
+#mobile-tabs .mtab.active svg{stroke:var(--blue)}
+@media(max-width:768px){
+  body.data-loaded #mobile-tabs{display:flex}
+}
+</style>
+</head>
+<body>
+<div id="tooltip"><div class="tt-country"></div><div class="tt-pct"></div><div class="tt-rows"></div></div>
+<canvas id="confetti-canvas"></canvas>
+
+<header>
+  <div class="logo">JEGR <em>Portfolio</em></div>
+  <nav class="nav-tabs" id="nav-tabs" style="display:none">
+    <button class="ntab active" onclick="switchTab('overview',this)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+      <span id="tab-overview-lbl"></span>
+    </button>
+    <button class="ntab" onclick="switchTab('geo',this)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+      <span id="tab-geo-lbl"></span>
+    </button>
+    <button class="ntab" onclick="switchTab('sim',this)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+      <span id="tab-sim-lbl"></span>
+    </button>
+    <button class="ntab" onclick="switchTab('trades',this)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+      <span id="tab-trades-lbl"></span>
+    </button>
+    <button class="ntab" onclick="switchTab('watchlist',this)">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="3"/><path d="M3 21v-2a9 9 0 0 1 18 0v2"/><path d="M12 15v6"/><path d="M9 18h6"/></svg>
+      <span id="tab-watchlist-lbl">Buy Plan</span>
+    </button>
+
+  </nav>
+  <div class="header-right">
+    <span id="last-updated"></span>
+    <button id="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark">
+      <svg id="theme-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      <svg id="theme-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+    <select id="lang-select" onchange="setLang(this.value)">
+      <option value="nl">🇧🇪 NL</option>
+      <option value="en">🇬🇧 EN</option>
+      <option value="de">🇩🇪 DE</option>
+      <option value="es">🇪🇸 ES</option>
+      <option value="it">🇮🇹 IT</option>
+    </select>
+    <button id="upload-btn" onclick="document.getElementById('file-input').click()">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      <span id="upload-lbl"></span>
+    </button>
+    <button id="sync-btn" onclick="syncGoogleSheet()" title="Synchroniseer met Google Sheets" style="display:flex;align-items:center;gap:5px;padding:6px 12px;border-radius:8px;border:1px solid rgba(34,197,94,.4);background:rgba(34,197,94,.1);color:var(--green);font-size:.75rem;font-weight:600;cursor:pointer;transition:all .15s">
+      <svg id="sync-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+      <span id="sync-lbl">Sync</span>
+    </button>
+    <input type="file" id="file-input" accept=".csv">
+  </div>
+</header>
+
+<main>
+  <!-- WELCOME -->
+  <div id="welcome">
+    <h1>Portfolio <span>Dashboard</span></h1>
+    <p id="welcome-sub"></p>
+    <div class="lang-picker" id="lang-picker">
+      <button class="lang-btn active" onclick="setLang('nl',this)">🇧🇪 Nederlands</button>
+      <button class="lang-btn" onclick="setLang('en',this)">🇬🇧 English</button>
+      <button class="lang-btn" onclick="setLang('de',this)">🇩🇪 Deutsch</button>
+      <button class="lang-btn" onclick="setLang('es',this)">🇪🇸 Español</button>
+      <button class="lang-btn" onclick="setLang('it',this)">🇮🇹 Italiano</button>
+    </div>
+    <div id="drop-big" onclick="document.getElementById('file-input').click()">
+      <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke-width="1.4"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+      <p id="drop-big-text"></p>
+    </div>
+    <div style="margin-top:12px;text-align:center">
+      <button onclick="syncGoogleSheet()" style="display:inline-flex;align-items:center;gap:7px;padding:10px 20px;border-radius:10px;border:1px solid rgba(34,197,94,.4);background:rgba(34,197,94,.12);color:var(--green);font-size:.82rem;font-weight:600;cursor:pointer;transition:all .2s">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+        Automatisch laden vanuit Google Sheets
+      </button>
+      <p style="font-size:.7rem;color:var(--muted);margin-top:8px">Laadt automatisch je laatste data op</p>
+    </div>
+  </div>
+  <!-- OVERZICHT -->
+        <div id="view-overview">
+          <div class="kpi-row anim" id="kpi-overview"></div>
+    <div class="grid-3 anim" style="animation-delay:.05s">
+      <div class="card"><div class="card-title" id="lbl-sector-alloc"></div><div class="donut-wrap"><svg id="donut-svg" width="130" height="130" viewBox="0 0 130 130"></svg><div class="leg" id="leg"></div></div></div>
+      <div class="card"><div class="card-title" id="lbl-valuation"></div><div class="val-rows" id="val-rows"></div></div>
+      <div class="card"><div class="card-title" id="lbl-ret-dist"></div><canvas id="hist-canvas" height="160"></canvas></div>
+    </div>
+    <div class="alloc-card anim" style="animation-delay:.1s">
+      <div class="card-title" id="lbl-alloc-pos"></div>
+      <div style="position:relative">
+        <canvas id="alloc-bubble-canvas" style="width:100%;border-radius:8px;cursor:pointer"></canvas>
+        <div id="alloc-bubble-tt" style="position:absolute;display:none;background:rgba(10,14,22,.97);border:1px solid rgba(59,130,246,.3);border-radius:8px;padding:8px 12px;font-size:.72rem;pointer-events:none;z-index:10;white-space:nowrap;backdrop-filter:blur(8px)"></div>
+      </div>
+    </div>
+    <div class="table-card anim" style="animation-delay:.12s">
+      <div class="table-head">
+        <div class="table-head-title" id="lbl-positions"></div>
+        <div class="filters">
+          <button class="ftab on" onclick="setFilter('all',this)" id="ftab-all"></button>
+          <button class="ftab" onclick="setFilter('winners',this)" id="ftab-win"></button>
+          <button class="ftab" onclick="setFilter('losers',this)" id="ftab-los"></button>
+          <button class="ftab" onclick="setFilter('undervalued',this)" id="ftab-under"></button>
+        </div>
+      </div>
+      <div class="tbl-wrap"><table><thead id="tbl-head"><tr></tr></thead><tbody id="tbl-body"></tbody></table></div>
+    </div>
+    <div class="bottom-row anim" style="animation-delay:.15s">
+      <div class="card"><div class="card-title" id="lbl-top-perf"></div><div class="perf-list" id="top-list"></div></div>
+      <div class="card"><div class="card-title" id="lbl-worst-perf"></div><div class="perf-list" id="bot-list"></div></div>
+    </div>
+    <!-- PERFORMANCE TIMELINE -->
+    <div class="card anim" style="animation-delay:.18s;padding:20px 22px" id="perf-timeline-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+        <div class="card-title" style="margin:0">📈 Gerealiseerde P&L — 2026</div>
+        <div id="perf-timeline-total" style="font-family:var(--mono);font-size:.85rem;font-weight:700"></div>
+      </div>
+      <div style="position:relative">
+        <canvas id="perf-timeline-canvas" height="180"></canvas>
+        <div id="perf-tooltip" style="position:absolute;display:none;background:rgba(10,14,22,.97);border:1px solid rgba(59,130,246,.3);border-radius:8px;padding:8px 12px;font-size:.72rem;pointer-events:none;z-index:10;white-space:nowrap;backdrop-filter:blur(8px)"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- GEO -->
+  <div id="view-geo">
+    <div class="kpi-row anim" id="kpi-geo"></div>
+    <div class="geo-layout anim" style="animation-delay:.06s">
+      <div class="map-card">
+        <div class="card-title" id="lbl-world-map"></div>
+        <div id="map-container">
+          <div class="map-loading" id="map-loading"><div class="spin"></div><span id="lbl-loading-map"></span></div>
+          <svg id="map-svg" style="display:none"></svg>
+        </div>
+        <div class="map-legend-row"><span class="legend-lbl">0%</span><div class="legend-grad"></div><span class="legend-lbl" id="legend-max">—</span></div>
+      </div>
+      <div class="geo-sidebar">
+        <div class="card"><div class="card-title" id="lbl-countries-rank"></div><div class="country-list" id="country-list"></div></div>
+        <div class="card" id="dp"><div class="card-title" id="lbl-detail"></div><div class="dp-flag-name" id="dp-name"></div><div class="dp-pct" id="dp-pct"></div><div class="dp-rows" id="dp-rows"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SIMULATOR -->
+  <div id="view-sim">
+    <div class="sim-header-row anim" id="sim-kpis"></div>
+    <div class="sim-layout anim" style="animation-delay:.05s">
+      <div class="card">
+        <div class="card-title" style="display:flex;justify-content:space-between;align-items:center">
+          <span id="lbl-sim-title"></span>
+          <button class="clear-btn" onclick="clearTargets()" id="lbl-sim-clear"></button>
+        </div>
+        <div class="tbl-wrap" style="margin-top:4px">
+          <table>
+            <thead id="sim-thead"><tr></tr></thead>
+            <tbody id="sim-body"></tbody>
+          </table>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:11px">
+        <div class="sim-total-card">
+          <div class="sim-total-label" id="lbl-sim-total-label"></div>
+          <div class="sim-total-val" id="sim-total-gain">—</div>
+          <div class="sim-total-sub" id="sim-total-sub"></div>
+        </div>
+        <div class="card"><div class="card-title" id="lbl-sim-best"></div><div class="sim-top-list" id="sim-top-list"></div></div>
+        <div class="card" style="font-size:.73rem;color:var(--muted);line-height:1.65" id="lbl-sim-note"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VERKOPEN -->
+  <div id="view-trades">
+    <div class="kpi-row anim" id="kpi-trades"></div>
+    <div class="trades-layout anim" style="animation-delay:.05s">
+      <div>
+        <div class="trade-form">
+          <div class="card-title" style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+            <span id="lbl-trade-form-title"></span>
+          </div>
+          <div class="form-grid">
+            <div class="form-group"><label class="form-label" id="lbl-tr-ticker"></label><input class="form-input" id="tr-ticker" autocomplete="off"></div>
+            <div class="form-group"><label class="form-label" id="lbl-tr-date"></label><input class="form-input" id="tr-date" type="date"></div>
+            <div class="form-group"><label class="form-label" id="lbl-tr-shares"></label><input class="form-input" id="tr-shares" type="number" min="0" step="any"></div>
+            <div class="form-group">
+              <label class="form-label">Valuta</label>
+              <select class="form-input" id="tr-currency">
+                <option value="USD">🇺🇸 USD</option>
+                <option value="EUR">🇪🇺 EUR</option>
+                <option value="GBP">🇬🇧 GBP</option>
+              </select>
+            </div>
+            <div class="form-group"><label class="form-label" id="lbl-tr-sell"></label><input class="form-input" id="tr-sell" type="number" min="0" step="0.01"></div>
+            <div class="form-group"><label class="form-label" id="lbl-tr-buy"></label><input class="form-input" id="tr-buy" type="number" min="0" step="0.01"></div>
+            <div class="form-group"><label class="form-label" id="lbl-tr-sector"></label><input class="form-input" id="tr-sector"></div>
+          </div>
+          <div class="form-actions">
+            <button class="btn-primary" onclick="addTrade()">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              <span id="lbl-tr-add"></span>
+            </button>
+            <button class="btn-secondary" onclick="clearTradeForm()" id="lbl-tr-clear"></button>
+          </div>
+        </div>
+        <div class="trades-table-card">
+          <div class="table-head">
+            <div class="table-head-title"><span id="lbl-tr-history"></span> <span class="badge" id="trades-count">0</span></div>
+            <button class="clear-btn" onclick="confirmClearTrades()" id="lbl-tr-clear-all"></button>
+          </div>
+          <div class="tbl-wrap">
+            <table class="trades-table">
+              <thead id="trades-thead"><tr></tr></thead>
+              <tbody id="trades-body"></tbody>
+            </table>
+          </div>
+          <div id="trades-empty" class="empty-state" style="display:none">
+            <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+            <span id="lbl-tr-no-trades"></span>
+          </div>
+        </div>
+      </div>
+      <div class="trades-sidebar">
+        <div class="ts-total-card">
+          <div class="ts-total-label" id="lbl-ts-total-label"></div>
+          <div class="ts-total-val" id="ts-total">—</div>
+          <div class="ts-total-sub" id="ts-sub"></div>
+        </div>
+        <div class="card"><div class="card-title" id="lbl-ts-best"></div><div class="ts-list" id="ts-best"></div></div>
+        <div class="card"><div class="card-title" id="lbl-ts-per-ticker"></div><div class="ts-list" id="ts-per-ticker"></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BUY PLAN -->
+  <div id="view-watchlist">
+    <div class="kpi-row anim" id="kpi-watchlist"></div>
+
+    <div class="card anim" style="animation-delay:.05s;margin-bottom:14px">
+      <div class="card-title" style="margin-bottom:14px">🎯 Positie toevoegen aan Buy Plan</div>
+      <div class="form-grid">
+        <div class="form-group">
+          <label class="form-label">Ticker</label>
+          <input class="form-input" id="bp-ticker" autocomplete="off" placeholder="bv. IREN" style="text-transform:uppercase">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Valuta</label>
+          <select class="form-input" id="bp-currency">
+            <option value="USD">🇺🇸 USD</option>
+            <option value="EUR">🇪🇺 EUR</option>
+            <option value="GBP">🇬🇧 GBP</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Aantal aandelen</label>
+          <input class="form-input" id="bp-shares" type="number" min="0" step="1" placeholder="0">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Buy 1 (prijs)</label>
+          <input class="form-input" id="bp-buy1" type="number" min="0" step="0.01" placeholder="0.00">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Buy 2 (prijs)</label>
+          <input class="form-input" id="bp-buy2" type="number" min="0" step="0.01" placeholder="0.00">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Buy 3 (prijs)</label>
+          <input class="form-input" id="bp-buy3" type="number" min="0" step="0.01" placeholder="0.00">
+        </div>
+        <div class="form-group" style="grid-column:1/-1">
+          <label class="form-label">Notitie</label>
+          <input class="form-input" id="bp-note" autocomplete="off" placeholder="Reden / strategie…">
+        </div>
+      </div>
+      <div class="form-actions" style="margin-top:12px">
+        <button class="btn-primary" onclick="addBuyPlan()" style="background:var(--teal);color:#000;font-weight:700">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Toevoegen
+        </button>
+        <button class="btn-secondary" onclick="clearBpForm()">Leegmaken</button>
+      </div>
+    </div>
+
+    <div class="card anim" style="animation-delay:.1s;padding:0;overflow:hidden">
+      <div class="table-head">
+        <div class="table-head-title">Buy Plan <span class="badge" id="bp-count">0</span></div>
+        <button class="clear-btn" onclick="confirmClearBuyPlan()">✕ Alles wissen</button>
+      </div>
+      <div class="tbl-wrap">
+        <table>
+          <thead><tr>
+            <th>Ticker</th><th>Valuta</th><th>Aandelen</th>
+            <th>Buy 1</th><th>Buy 2</th><th>Buy 3</th>
+            <th>Totaal (munt)</th><th>Totaal EUR ~</th>
+            <th>Tranches ✓</th><th>Notitie</th><th></th>
+          </tr></thead>
+          <tbody id="bp-body"></tbody>
+        </table>
+      </div>
+      <div id="bp-empty" class="empty-state" style="display:none">
+        <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M3 21v-2a9 9 0 0 1 18 0v2"/></svg>
+        <span>Nog geen posities in je Buy Plan.</span>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="https://unpkg.com/d3@7/dist/d3.min.js"></script>
+<script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+/* ═══ PALETTE ════════════════════════════════════════════ */
+const PAL=['#3b82f6','#2dd4bf','#f59e0b','#a78bfa','#60a5fa','#34d399','#fbbf24','#38bdf8','#4ade80','#c084fc','#fb923c','#f87171','#22d3ee','#86efac','#fde68a'];
+
+/* ═══ TRANSLATIONS ═══════════════════════════════════════ */
+const I18N={
+nl:{tab_overview:'Overzicht',tab_geo:'Geo Kaart',tab_sim:'Koersdoelen',tab_pdf:'PDF Rapport',tab_trades:'Verkopen',tab_watchlist:'Watchlist',upload:'Upload CSV',welcome_sub:'Upload je Google Finance CSV om je volledige portfolio te analyseren.',drop_hint:'Sleep CSV hier, of klik om te bladeren',
+kpi_day:'Dag Verschil',kpi_day_sub:'vs gisteren',kpi_total:'Totale Portfoliowaarde',kpi_pnl:'Totale P&L',kpi_cash:'Cashpositie',kpi_winrate:'Winratio',kpi_fx:'USD / EUR',kpi_realized:'Gerealiseerde Winst',
+kpi_pos:'posities + cash',kpi_avail:'beschikbaar',kpi_win:'winners',kpi_los:'losers',kpi_rate:'Wisselkoers',kpi_totret:'totaalrendement',
+sec_alloc:'Sector Allocatie',valuation:'Waardering',ret_dist:'Rendement Distributie',alloc_pos:'Allocatie per Positie',
+lbl_positions:'Posities',filter_all:'Alle',filter_win:'Winners',filter_los:'Losers',filter_under:'Ondergewaardeerd',
+top_perf:'🏆 Top Performers',worst_perf:'📉 Grootste Verliezers',
+col_ticker:'Ticker',col_sector:'Sector',col_shares:'Aandelen',col_avg:'Gem. Prijs',col_cur:'Huidig',col_val:'Waarde (€)',col_pnl:'P&L (€)',col_ret:'Rendement %',col_alloc:'Alloc %',col_pe:'P/E',col_valuation:'Waardering',
+world_map:'Geografische spreiding — hover voor info, klik voor detail',countries_rank:'Landen Ranking',detail:'Detail',loading_map:'Wereldkaart laden…',map_err:'Kaart kon niet geladen worden.',
+geo_countries:'landen',geo_vs:'VS Allocatie',geo_eu:'Europese Allocatie',geo_asia:'Aziatische Allocatie',geo_dom:'dominante regio',geo_spread:'geografische spreiding',
+sim_title:'Koersdoelen — typ een doelprijs per aandeel',sim_clear:'✕ Wissen',sim_total_label:'Totale potentiële winst',sim_fill_hint:'Vul koersdoelen in om te berekenen',sim_best:'Grootste kansen',sim_note:'💡 Vul een doelprijs in. De simulator toont het effect op je totale portfoliowaarde als alle doelen bereikt worden.',
+sim_kpi_filled:'Koersdoelen ingevuld',sim_kpi_upside:'Grootste upside',sim_kpi_gain:'Potentiële totaalwinst',sim_kpi_new:'Nieuwe portfoliowaarde',sim_no_targets:'nog geen doelen',sim_filled1:'koersdoel',sim_filledN:'koersdoelen',sim_new_total:'Nieuw totaal',
+col_target:'Koersdoel',col_upside:'Upside %',col_gain:'Winst/Verlies',col_new_val:'Nieuwe Waarde',col_potential:'Potentieel',col_cur_price:'Huidige Koers',
+tr_form_title:'Verkoop toevoegen',tr_ticker:'Ticker',tr_date:'Datum',tr_shares:'Aantal aandelen',tr_sell:'Verkoopkoers',tr_buy:'Aankoopkoers',tr_sector:'Sector (optioneel)',
+tr_add:'Toevoegen',tr_clear:'Leegmaken',tr_history:'Verkoophistoriek',tr_clear_all:'✕ Alles wissen',
+col_date:'Datum',col_total_sell:'Verkoopwaarde',col_realized:'Gerealiseerde W/V',col_ret_pct:'Rendement %',
+tr_no_trades:'Nog geen verkopen toegevoegd.',ts_total_label:'Totaal gerealiseerde winst',ts_best:'Beste verkopen',ts_per_ticker:'Per aandeel',
+pdf_preview:'Voorvertoning Rapport',pdf_options:'Opties',pdf_content:'Inhoud',opt_kpis:"Samenvatting KPI's",opt_top10:'Top 10 posities',opt_sectors:'Sector spreiding',opt_targets:'Koersdoelen (indien ingevuld)',opt_trades:'Verkopen (indien aanwezig)',
+pdf_download_title:'Downloaden',pdf_download:'Download als PDF',pdf_print:'Afdrukken',pdf_info:'Het rapport bevat enkel publiek beschikbare portefeuillegegevens. Bewaar of deel het naar eigen inzicht.',
+rpt_summary:'Samenvatting',rpt_top10:'Top 10 Posities',rpt_sectors:'Sector Spreiding',rpt_targets:'Koersdoelen',rpt_trades:'Gerealiseerde Verkopen',rpt_footer:'Gegenereerd via JEGR Portfolio Dashboard · Uitsluitend ter informatie',
+rpt_ticker:'Ticker',rpt_sector:'Sector',rpt_val:'Waarde',rpt_alloc:'Alloc',rpt_pnl:'P&L',rpt_ret:'Rend.',rpt_valuation:'Waardering',
+rpt_sec_weight:'Gewicht',rpt_target:'Doel',rpt_upside:'Upside',rpt_potential:'Potentieel',
+rpt_date_lbl:'Datum',rpt_buy:'Aankoopkoers',rpt_sell_price:'Verkoopkoers',rpt_sell_val:'Verkoopwaarde',rpt_realized:'Gerealiseerd',
+val_over:'Overgewaardeerd',val_fair:'Eerlijk gewaardeerd',val_under:'Ondergewaardeerd',val_none:'Geen rating',
+},
+
+en:{tab_overview:'Overview',tab_geo:'Geo Map',tab_sim:'Price Targets',tab_pdf:'PDF Report',tab_trades:'Sales',tab_watchlist:'Watchlist',upload:'Upload CSV',welcome_sub:'Upload your Google Finance CSV to analyse your full portfolio.',drop_hint:'Drag CSV here, or click to browse',
+kpi_day:'Day Change',kpi_day_sub:'vs yesterday',kpi_total:'Total Portfolio Value',kpi_pnl:'Total P&L',kpi_cash:'Cash Position',kpi_winrate:'Win Rate',kpi_fx:'USD / EUR',kpi_realized:'Realized Profit',
+kpi_pos:'positions + cash',kpi_avail:'available',kpi_win:'winners',kpi_los:'losers',kpi_rate:'Exchange rate',kpi_totret:'total return',
+sec_alloc:'Sector Allocation',valuation:'Valuation',ret_dist:'Return Distribution',alloc_pos:'Allocation by Position',
+lbl_positions:'Positions',filter_all:'All',filter_win:'Winners',filter_los:'Losers',filter_under:'Undervalued',
+top_perf:'🏆 Top Performers',worst_perf:'📉 Biggest Losers',
+col_ticker:'Ticker',col_sector:'Sector',col_shares:'Shares',col_avg:'Avg Price',col_cur:'Current',col_val:'Value (€)',col_pnl:'P&L (€)',col_ret:'Return %',col_alloc:'Alloc %',col_pe:'P/E',col_valuation:'Valuation',
+world_map:'Geographic allocation — hover for info, click for detail',countries_rank:'Countries Ranking',detail:'Detail',loading_map:'Loading world map…',map_err:'Map could not be loaded.',
+geo_countries:'countries',geo_vs:'US Allocation',geo_eu:'European Allocation',geo_asia:'Asian Allocation',geo_dom:'dominant region',geo_spread:'geographic allocation',
+sim_title:'Price targets — type a target price per stock',sim_clear:'✕ Clear',sim_total_label:'Total potential gain',sim_fill_hint:'Enter price targets to calculate',sim_best:'Biggest opportunities',sim_note:'💡 Enter a target price. The simulator shows the effect on your total portfolio value if all targets are reached.',
+sim_kpi_filled:'Targets set',sim_kpi_upside:'Biggest upside',sim_kpi_gain:'Potential total gain',sim_kpi_new:'New portfolio value',sim_no_targets:'no targets yet',sim_filled1:'target',sim_filledN:'targets',sim_new_total:'New total',
+col_target:'Target',col_upside:'Upside %',col_gain:'P&L',col_new_val:'New Value',col_potential:'Potential',col_cur_price:'Current Price',
+tr_form_title:'Add sale',tr_ticker:'Ticker',tr_date:'Date',tr_shares:'Shares sold',tr_sell:'Sell price',tr_buy:'Buy price',tr_sector:'Sector (optional)',
+tr_add:'Add',tr_clear:'Clear',tr_history:'Sales history',tr_clear_all:'✕ Clear all',
+col_date:'Date',col_total_sell:'Sale value',col_realized:'Realized P&L',col_ret_pct:'Return %',
+tr_no_trades:'No sales added yet.',ts_total_label:'Total realized profit',ts_best:'Best sales',ts_per_ticker:'Per stock',
+pdf_preview:'Report Preview',pdf_options:'Options',pdf_content:'Content',opt_kpis:'Summary KPIs',opt_top10:'Top 10 positions',opt_sectors:'Sector allocation',opt_targets:'Price targets (if set)',opt_trades:'Sales (if any)',
+pdf_download_title:'Download',pdf_download:'Download as PDF',pdf_print:'Print',pdf_info:'The report only contains publicly available portfolio data.',
+rpt_summary:'Summary',rpt_top10:'Top 10 Positions',rpt_sectors:'Sector Allocation',rpt_targets:'Price Targets',rpt_trades:'Realized Sales',rpt_footer:'Generated via JEGR Portfolio Dashboard · For information purposes only',
+rpt_ticker:'Ticker',rpt_sector:'Sector',rpt_val:'Value',rpt_alloc:'Alloc',rpt_pnl:'P&L',rpt_ret:'Ret.',rpt_valuation:'Valuation',
+rpt_sec_weight:'Weight',rpt_target:'Target',rpt_upside:'Upside',rpt_potential:'Potential',
+rpt_date_lbl:'Date',rpt_buy:'Buy price',rpt_sell_price:'Sell price',rpt_sell_val:'Sale value',rpt_realized:'Realized',
+val_over:'Overvalued',val_fair:'Fairly Valued',val_under:'Undervalued',val_none:'No rating',
+},
+
+de:{tab_overview:'Übersicht',tab_geo:'Geo-Karte',tab_sim:'Kursziele',tab_pdf:'PDF-Bericht',tab_trades:'Verkäufe',tab_watchlist:'Watchlist',upload:'CSV hochladen',welcome_sub:'Lade deine Google Finance CSV hoch, um dein Portfolio zu analysieren.',drop_hint:'CSV hier ablegen oder klicken',
+kpi_day:'Tagesänderung',kpi_day_sub:'vs gestern',kpi_total:'Gesamtportfoliowert',kpi_pnl:'Gesamt G&V',kpi_cash:'Cashposition',kpi_winrate:'Gewinnquote',kpi_fx:'USD / EUR',kpi_realized:'Realisierter Gewinn',
+kpi_pos:'Positionen + Cash',kpi_avail:'verfügbar',kpi_win:'Gewinner',kpi_los:'Verlierer',kpi_rate:'Wechselkurs',kpi_totret:'Gesamtrendite',
+sec_alloc:'Sektorallokation',valuation:'Bewertung',ret_dist:'Renditeverteilung',alloc_pos:'Allokation je Position',
+lbl_positions:'Positionen',filter_all:'Alle',filter_win:'Gewinner',filter_los:'Verlierer',filter_under:'Unterbewertet',
+top_perf:'🏆 Top Performer',worst_perf:'📉 Größte Verlierer',
+col_ticker:'Ticker',col_sector:'Sektor',col_shares:'Aktien',col_avg:'Ø Preis',col_cur:'Aktuell',col_val:'Wert (€)',col_pnl:'G&V (€)',col_ret:'Rendite %',col_alloc:'Allok %',col_pe:'KGV',col_valuation:'Bewertung',
+world_map:'Geografische Verteilung — hover für Info, klicken für Detail',countries_rank:'Länder-Ranking',detail:'Detail',loading_map:'Weltkarte wird geladen…',map_err:'Karte konnte nicht geladen werden.',
+geo_countries:'Länder',geo_vs:'USA-Allokation',geo_eu:'Europ. Allokation',geo_asia:'Asiat. Allokation',geo_dom:'dominante Region',geo_spread:'geografische Allokation',
+sim_title:'Kursziele — Zielkurs je Aktie eingeben',sim_clear:'✕ Leeren',sim_total_label:'Gesamter potenzieller Gewinn',sim_fill_hint:'Kursziele eingeben zum Berechnen',sim_best:'Größte Chancen',sim_note:'💡 Zielkurs eingeben. Der Simulator zeigt die Auswirkung auf den Gesamtwert.',
+sim_kpi_filled:'Kursziele gesetzt',sim_kpi_upside:'Größtes Upside',sim_kpi_gain:'Potenzieller Gesamtgewinn',sim_kpi_new:'Neuer Portfoliowert',sim_no_targets:'noch keine Ziele',sim_filled1:'Ziel',sim_filledN:'Ziele',sim_new_total:'Neuer Gesamt',
+col_target:'Kursziel',col_upside:'Upside %',col_gain:'G&V',col_new_val:'Neuer Wert',col_potential:'Potenzial',col_cur_price:'Aktueller Kurs',
+tr_form_title:'Verkauf hinzufügen',tr_ticker:'Ticker',tr_date:'Datum',tr_shares:'Verkaufte Aktien',tr_sell:'Verkaufskurs (€)',tr_buy:'Kaufkurs (€)',tr_sector:'Sektor (optional)',
+tr_add:'Hinzufügen',tr_clear:'Leeren',tr_history:'Verkaufshistorie',tr_clear_all:'✕ Alles löschen',
+col_date:'Datum',col_total_sell:'Verkaufswert',col_realized:'Realisierter G&V',col_ret_pct:'Rendite %',
+tr_no_trades:'Noch keine Verkäufe.',ts_total_label:'Gesamter realisierter Gewinn',ts_best:'Beste Verkäufe',ts_per_ticker:'Pro Aktie',
+pdf_preview:'Berichtsvorschau',pdf_options:'Optionen',pdf_content:'Inhalt',opt_kpis:'Zusammenfassung',opt_top10:'Top 10 Positionen',opt_sectors:'Sektorverteilung',opt_targets:'Kursziele (falls gesetzt)',opt_trades:'Verkäufe (falls vorhanden)',
+pdf_download_title:'Herunterladen',pdf_download:'Als PDF herunterladen',pdf_print:'Drucken',pdf_info:'Der Bericht enthält nur öffentlich verfügbare Portfoliodaten.',
+rpt_summary:'Zusammenfassung',rpt_top10:'Top 10 Positionen',rpt_sectors:'Sektorverteilung',rpt_targets:'Kursziele',rpt_trades:'Realisierte Verkäufe',rpt_footer:'Erstellt via JEGR Portfolio Dashboard · Nur zur Information',
+rpt_ticker:'Ticker',rpt_sector:'Sektor',rpt_val:'Wert',rpt_alloc:'Allok',rpt_pnl:'G&V',rpt_ret:'Rend.',rpt_valuation:'Bewertung',
+rpt_sec_weight:'Gewicht',rpt_target:'Ziel',rpt_upside:'Upside',rpt_potential:'Potenzial',
+rpt_date_lbl:'Datum',rpt_buy:'Kaufkurs',rpt_sell_price:'Verkaufskurs',rpt_sell_val:'Verkaufswert',rpt_realized:'Realisiert',
+val_over:'Überbewertet',val_fair:'Fair bewertet',val_under:'Unterbewertet',val_none:'Keine Bewertung',
+},
+
+es:{tab_overview:'Resumen',tab_geo:'Mapa Geo',tab_sim:'Objetivos',tab_pdf:'Informe PDF',tab_trades:'Ventas',tab_watchlist:'Watchlist',upload:'Subir CSV',welcome_sub:'Sube tu CSV de Google Finance para analizar tu cartera.',drop_hint:'Arrastra CSV aquí o haz clic',
+kpi_day:'Cambio Diario',kpi_day_sub:'vs ayer',kpi_total:'Valor Total Cartera',kpi_pnl:'P&G Total',kpi_cash:'Posición Cash',kpi_winrate:'Tasa Éxito',kpi_fx:'USD / EUR',kpi_realized:'Ganancia Realizada',
+kpi_pos:'posiciones + cash',kpi_avail:'disponible',kpi_win:'ganadores',kpi_los:'perdedores',kpi_rate:'Tipo de cambio',kpi_totret:'rendimiento total',
+sec_alloc:'Asignación Sectorial',valuation:'Valoración',ret_dist:'Distribución Rendimientos',alloc_pos:'Asignación por Posición',
+lbl_positions:'Posiciones',filter_all:'Todos',filter_win:'Ganadores',filter_los:'Perdedores',filter_under:'Infravalorados',
+top_perf:'🏆 Mejores',worst_perf:'📉 Peores',
+col_ticker:'Ticker',col_sector:'Sector',col_shares:'Acciones',col_avg:'Precio Medio',col_cur:'Actual',col_val:'Valor (€)',col_pnl:'P&G (€)',col_ret:'Rendimiento %',col_alloc:'Asig %',col_pe:'PER',col_valuation:'Valoración',
+world_map:'Distribución geográfica — hover para info, clic para detalle',countries_rank:'Ranking Países',detail:'Detalle',loading_map:'Cargando mapa…',map_err:'No se pudo cargar el mapa.',
+geo_countries:'países',geo_vs:'Asignación EE.UU.',geo_eu:'Asignación Europa',geo_asia:'Asignación Asia',geo_dom:'región dominante',geo_spread:'distribución geográfica',
+sim_title:'Objetivos de precio — introduce un objetivo por valor',sim_clear:'✕ Limpiar',sim_total_label:'Ganancia potencial total',sim_fill_hint:'Introduce objetivos para calcular',sim_best:'Mayores oportunidades',sim_note:'💡 Introduce un objetivo de precio. El simulador muestra el efecto sobre el valor total.',
+sim_kpi_filled:'Objetivos definidos',sim_kpi_upside:'Mayor potencial',sim_kpi_gain:'Ganancia potencial total',sim_kpi_new:'Nuevo valor cartera',sim_no_targets:'sin objetivos',sim_filled1:'objetivo',sim_filledN:'objetivos',sim_new_total:'Nuevo total',
+col_target:'Objetivo',col_upside:'Potencial %',col_gain:'P&G',col_new_val:'Nuevo Valor',col_potential:'Potencial',col_cur_price:'Precio Actual',
+tr_form_title:'Añadir venta',tr_ticker:'Ticker',tr_date:'Fecha',tr_shares:'Acciones vendidas',tr_sell:'Precio venta',tr_buy:'Precio compra',tr_sector:'Sector (opcional)',
+tr_add:'Añadir',tr_clear:'Limpiar',tr_history:'Historial ventas',tr_clear_all:'✕ Borrar todo',
+col_date:'Fecha',col_total_sell:'Valor venta',col_realized:'P&G Realizado',col_ret_pct:'Rendimiento %',
+tr_no_trades:'Aún no hay ventas.',ts_total_label:'Ganancia total realizada',ts_best:'Mejores ventas',ts_per_ticker:'Por acción',
+pdf_preview:'Vista previa',pdf_options:'Opciones',pdf_content:'Contenido',opt_kpis:'Resumen KPIs',opt_top10:'Top 10 posiciones',opt_sectors:'Distribución sectorial',opt_targets:'Objetivos (si definidos)',opt_trades:'Ventas (si hay)',
+pdf_download_title:'Descargar',pdf_download:'Descargar como PDF',pdf_print:'Imprimir',pdf_info:'El informe solo contiene datos de cartera disponibles públicamente.',
+rpt_summary:'Resumen',rpt_top10:'Top 10 Posiciones',rpt_sectors:'Distribución Sectorial',rpt_targets:'Objetivos',rpt_trades:'Ventas Realizadas',rpt_footer:'Generado via JEGR Portfolio Dashboard · Solo informativo',
+rpt_ticker:'Ticker',rpt_sector:'Sector',rpt_val:'Valor',rpt_alloc:'Asig',rpt_pnl:'P&G',rpt_ret:'Rend.',rpt_valuation:'Valoración',
+rpt_sec_weight:'Peso',rpt_target:'Objetivo',rpt_upside:'Potencial',rpt_potential:'Potencial',
+rpt_date_lbl:'Fecha',rpt_buy:'Precio compra',rpt_sell_price:'Precio venta',rpt_sell_val:'Valor venta',rpt_realized:'Realizado',
+val_over:'Sobrevalorado',val_fair:'Valorado justamente',val_under:'Infravalorado',val_none:'Sin valoración',
+},
+
+it:{tab_overview:'Panoramica',tab_geo:'Mappa Geo',tab_sim:'Obiettivi',tab_pdf:'Report PDF',tab_trades:'Vendite',tab_watchlist:'Watchlist',upload:'Carica CSV',welcome_sub:'Carica il tuo CSV di Google Finance per analizzare il portafoglio.',drop_hint:'Trascina CSV qui o clicca',
+kpi_day:'Variazione Giornaliera',kpi_day_sub:'vs ieri',kpi_total:'Valore Totale Portafoglio',kpi_pnl:'P&L Totale',kpi_cash:'Posizione Cash',kpi_winrate:'Tasso Vincita',kpi_fx:'USD / EUR',kpi_realized:'Utile Realizzato',
+kpi_pos:'posizioni + cash',kpi_avail:'disponibile',kpi_win:'vincenti',kpi_los:'perdenti',kpi_rate:'Tasso di cambio',kpi_totret:'rendimento totale',
+sec_alloc:'Allocazione Settoriale',valuation:'Valutazione',ret_dist:'Distribuzione Rendimenti',alloc_pos:'Allocazione per Posizione',
+lbl_positions:'Posizioni',filter_all:'Tutti',filter_win:'Vincenti',filter_los:'Perdenti',filter_under:'Sottovalutati',
+top_perf:'🏆 Migliori',worst_perf:'📉 Peggiori',
+col_ticker:'Ticker',col_sector:'Settore',col_shares:'Azioni',col_avg:'Prezzo Medio',col_cur:'Attuale',col_val:'Valore (€)',col_pnl:'P&L (€)',col_ret:'Rendimento %',col_alloc:'Alloc %',col_pe:'P/E',col_valuation:'Valutazione',
+world_map:'Distribuzione geografica — hover per info, clic per dettaglio',countries_rank:'Classifica Paesi',detail:'Dettaglio',loading_map:'Caricamento mappa…',map_err:'Impossibile caricare la mappa.',
+geo_countries:'paesi',geo_vs:'Allocazione USA',geo_eu:'Allocazione Europa',geo_asia:'Allocazione Asia',geo_dom:'regione dominante',geo_spread:'distribuzione geografica',
+sim_title:'Obiettivi di prezzo — inserisci un obiettivo per titolo',sim_clear:'✕ Svuota',sim_total_label:'Guadagno potenziale totale',sim_fill_hint:'Inserisci obiettivi per calcolare',sim_best:'Maggiori opportunità',sim_note:'💡 Inserisci un obiettivo di prezzo. Il simulatore mostra l\'effetto sul valore totale.',
+sim_kpi_filled:'Obiettivi impostati',sim_kpi_upside:'Maggior potenziale',sim_kpi_gain:'Guadagno potenziale totale',sim_kpi_new:'Nuovo valore portafoglio',sim_no_targets:'nessun obiettivo',sim_filled1:'obiettivo',sim_filledN:'obiettivi',sim_new_total:'Nuovo totale',
+col_target:'Obiettivo',col_upside:'Potenziale %',col_gain:'P&L',col_new_val:'Nuovo Valore',col_potential:'Potenziale',col_cur_price:'Prezzo Attuale',
+tr_form_title:'Aggiungi vendita',tr_ticker:'Ticker',tr_date:'Data',tr_shares:'Azioni vendute',tr_sell:'Prezzo vendita',tr_buy:'Prezzo acquisto',tr_sector:'Settore (opzionale)',
+tr_add:'Aggiungi',tr_clear:'Svuota',tr_history:'Storico vendite',tr_clear_all:'✕ Cancella tutto',
+col_date:'Data',col_total_sell:'Valore vendita',col_realized:'P&L Realizzato',col_ret_pct:'Rendimento %',
+tr_no_trades:'Nessuna vendita ancora.',ts_total_label:'Utile totale realizzato',ts_best:'Migliori vendite',ts_per_ticker:'Per azione',
+pdf_preview:'Anteprima Report',pdf_options:'Opzioni',pdf_content:'Contenuto',opt_kpis:'Riepilogo KPI',opt_top10:'Top 10 posizioni',opt_sectors:'Distribuzione settoriale',opt_targets:'Obiettivi (se impostati)',opt_trades:'Vendite (se presenti)',
+pdf_download_title:'Scarica',pdf_download:'Scarica come PDF',pdf_print:'Stampa',pdf_info:'Il report contiene solo dati di portafoglio disponibili pubblicamente.',
+rpt_summary:'Riepilogo',rpt_top10:'Top 10 Posizioni',rpt_sectors:'Distribuzione Settoriale',rpt_targets:'Obiettivi di Prezzo',rpt_trades:'Vendite Realizzate',rpt_footer:'Generato via JEGR Portfolio Dashboard · Solo a scopo informativo',
+rpt_ticker:'Ticker',rpt_sector:'Settore',rpt_val:'Valore',rpt_alloc:'Alloc',rpt_pnl:'P&L',rpt_ret:'Rend.',rpt_valuation:'Valutazione',
+rpt_sec_weight:'Peso',rpt_target:'Obiettivo',rpt_upside:'Potenziale',rpt_potential:'Potenziale',
+rpt_date_lbl:'Data',rpt_buy:'Prezzo acquisto',rpt_sell_price:'Prezzo vendita',rpt_sell_val:'Valore vendita',rpt_realized:'Realizzato',
+val_over:'Sopravvalutato',val_fair:'Valutato equamente',val_under:'Sottovalutato',val_none:'Nessuna valutazione',
+},
+};
+
+let LANG=(()=>{try{return localStorage.getItem('jegr_lang')||'nl'}catch(e){return'nl'}})();
+const T=k=>(I18N[LANG]||I18N.nl)[k]||k;
+
+function setLang(lang,btn){
+  LANG=lang;
+  try{localStorage.setItem('jegr_lang',lang);}catch(e){}
+  // sync both selectors
+  const sel=document.getElementById('lang-select');if(sel)sel.value=lang;
+  document.querySelectorAll('.lang-btn').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  else{document.querySelectorAll('.lang-btn').forEach(b=>{if(b.onclick&&b.onclick.toString().includes(`'${lang}'`))b.classList.add('active');});}
+  applyLang();
+  if(ALL.length){renderOverview();renderGeoKPIs();renderCountryList();renderSimulator();renderTrades();}
+}
+
+function applyLang(){
+  // welcome
+  const ws=document.getElementById('welcome-sub');if(ws)ws.textContent=T('welcome_sub');
+  const dbt=document.getElementById('drop-big-text');if(dbt)dbt.textContent=T('drop_hint');
+  // header
+  const ul=document.getElementById('upload-lbl');if(ul)ul.textContent=T('upload');
+  const ls=document.getElementById('lang-select');if(ls)ls.value=LANG;
+  // tabs
+  const tabs={overview:'tab_overview',geo:'tab_geo',sim:'tab_sim',trades:'tab_trades',watchlist:'tab_watchlist'};
+  Object.entries(tabs).forEach(([k,v])=>{const el=document.getElementById('tab-'+k+'-lbl');if(el)el.textContent=T(v);});
+  // overview static labels
+  setTxt('lbl-sector-alloc',T('sec_alloc'));setTxt('lbl-valuation',T('valuation'));setTxt('lbl-ret-dist',T('ret_dist'));
+  setTxt('lbl-alloc-pos',T('alloc_pos'));setTxt('lbl-top-perf',T('top_perf'));setTxt('lbl-worst-perf',T('worst_perf'));
+  // table filters
+  setTxt('ftab-all',T('filter_all'));setTxt('ftab-win',T('filter_win'));setTxt('ftab-los',T('filter_los'));setTxt('ftab-under',T('filter_under'));
+  // positions label
+  const pl=document.getElementById('lbl-positions');if(pl){const b=pl.querySelector('.badge')||document.createElement('span');b.className='badge';b.id='pos-count';b.textContent=ALL.length||'0';pl.textContent=T('lbl_positions')+' ';pl.appendChild(b);}
+  // table header
+  const th=document.querySelector('#tbl-head tr');if(th){const cols=['col_ticker','col_sector','col_shares','col_avg','col_cur','col_val','col_pnl','col_ret','col_alloc','col_pe','col_valuation'];const keys=['ticker','sector','shares','avgPrice','curPrice','curEur','retEur','retPct','alloc','pe','val'];th.innerHTML=cols.map((c,i)=>`<th onclick="doSort('${keys[i]}')">${T(c)}</th>`).join('');}
+  // geo labels
+  setTxt('lbl-world-map',T('world_map'));setTxt('lbl-countries-rank',T('countries_rank'));setTxt('lbl-detail',T('detail'));setTxt('lbl-loading-map',T('loading_map'));
+  // sim labels
+  setTxt('lbl-sim-title',T('sim_title'));setTxt('lbl-sim-clear',T('sim_clear'));setTxt('lbl-sim-total-label',T('sim_total_label'));setTxt('lbl-sim-best',T('sim_best'));setTxt('lbl-sim-note',T('sim_note'));
+  const simTh=document.querySelector('#sim-thead tr');if(simTh)simTh.innerHTML=`<th>${T('col_ticker')}</th><th>${T('col_sector')}</th><th>${T('col_shares')}</th><th>${T('col_cur_price')}</th><th>${T('col_target')}</th><th>${T('col_upside')}</th><th>${T('col_gain')}</th><th>${T('col_new_val')}</th><th>${T('col_potential')}</th>`;
+  // trades labels
+  setTxt('lbl-trade-form-title',T('tr_form_title'));setTxt('lbl-tr-ticker',T('tr_ticker'));setTxt('lbl-tr-date',T('tr_date'));setTxt('lbl-tr-shares',T('tr_shares'));setTxt('lbl-tr-sell',T('tr_sell'));setTxt('lbl-tr-buy',T('tr_buy'));setTxt('lbl-tr-sector',T('tr_sector'));setTxt('lbl-tr-add',T('tr_add'));setTxt('lbl-tr-clear',T('tr_clear'));setTxt('lbl-tr-history',T('tr_history'));setTxt('lbl-tr-clear-all',T('tr_clear_all'));setTxt('lbl-tr-no-trades',T('tr_no_trades'));setTxt('lbl-ts-total-label',T('ts_total_label'));setTxt('lbl-ts-best',T('ts_best'));setTxt('lbl-ts-per-ticker',T('ts_per_ticker'));
+  const trTh=document.querySelector('#trades-thead tr');if(trTh)trTh.innerHTML=`<th>${T('col_ticker')}</th><th>${T('col_date')}</th><th>${T('col_shares')}</th><th>${T('tr_buy')}</th><th>${T('tr_sell')}</th><th>${T('col_total_sell')}</th><th>${T('col_realized')}</th><th>${T('col_ret_pct')}</th><th></th>`;
+}
+function setTxt(id,txt){const el=document.getElementById(id);if(el)el.textContent=txt;}
+
+/* ═══ PERSISTENCE ════════════════════════════════════════ */
+let TARGETS=(()=>{try{return JSON.parse(localStorage.getItem('jegr_targets')||'{}')}catch(e){return{}}})();
+const TRADES_DEFAULT=[
+  {id:1, ticker:'BABA', date:'2026-06-05',shares:30, sellPrice:106.1147,buyPrice:125.0333,sector:'',realizedPnl:-567.56, returnPct:-15.13,totalSell:3183.44},
+  {id:2, ticker:'NBIS', date:'2026-06-01',shares:10, sellPrice:229.901, buyPrice:51.834,  sector:'',realizedPnl:1780.67, returnPct:343.53,totalSell:2299.01},
+  {id:3, ticker:'NBIS', date:'2026-05-28',shares:10, sellPrice:190.517, buyPrice:51.834,  sector:'',realizedPnl:1386.83, returnPct:267.55,totalSell:1905.17},
+  {id:4, ticker:'SIPEF',date:'2026-05-21',shares:10, sellPrice:90.383,  buyPrice:64.023,  sector:'',realizedPnl:263.60,  returnPct:41.17, totalSell:903.83},
+  {id:5, ticker:'S',    date:'2026-04-10',shares:100,sellPrice:10.3281, buyPrice:15.171,  sector:'',realizedPnl:-484.29, returnPct:-31.92,totalSell:1032.81},
+  {id:6, ticker:'SOFINA',date:'2026-04-07',shares:10,sellPrice:216.04,  buyPrice:249.85,  sector:'',realizedPnl:-338.10, returnPct:-13.53,totalSell:2160.40},
+  {id:7, ticker:'QTREX',date:'2026-04-07',shares:500,sellPrice:0.3657,  buyPrice:0.7698,  sector:'',realizedPnl:-202.06, returnPct:-52.50,totalSell:182.84},
+  {id:8, ticker:'MTEA', date:'2026-04-07',shares:30, sellPrice:67.2523, buyPrice:71.6523, sector:'',realizedPnl:-132.00, returnPct:-6.14, totalSell:2017.57},
+  {id:9, ticker:'AMZN', date:'2026-04-06',shares:20, sellPrice:181.57,  buyPrice:155.992, sector:'',realizedPnl:511.56,  returnPct:16.40, totalSell:3631.40},
+  {id:10,ticker:'LMND', date:'2026-03-23',shares:25, sellPrice:58.3148, buyPrice:33.114,  sector:'',realizedPnl:630.02,  returnPct:76.10, totalSell:1457.87},
+  {id:11,ticker:'TMDX', date:'2026-03-18',shares:20, sellPrice:101.1315,buyPrice:108.064, sector:'',realizedPnl:-138.65, returnPct:-6.42, totalSell:2022.63},
+  {id:12,ticker:'DEME', date:'2026-03-03',shares:10, sellPrice:179.17,  buyPrice:141.895, sector:'',realizedPnl:372.75,  returnPct:26.27, totalSell:1791.70},
+  {id:13,ticker:'CPSI', date:'2026-02-11',shares:75, sellPrice:11.5223, buyPrice:11.3759, sector:'',realizedPnl:10.98,   returnPct:1.29,  totalSell:864.17},
+  {id:14,ticker:'NBIS', date:'2026-02-05',shares:25, sellPrice:66.8056, buyPrice:51.8336, sector:'',realizedPnl:374.30,  returnPct:28.88, totalSell:1670.14},
+  {id:15,ticker:'ASTS', date:'2026-02-05',shares:65, sellPrice:82.4175, buyPrice:26.6031, sector:'',realizedPnl:3627.94, returnPct:209.80,totalSell:5357.14},
+  {id:16,ticker:'RKLB', date:'2026-02-05',shares:70, sellPrice:58.2109, buyPrice:22.5287, sector:'',realizedPnl:2497.75, returnPct:158.39,totalSell:4074.76},
+  {id:17,ticker:'NVO',  date:'2026-02-04',shares:4,  sellPrice:40.3525, buyPrice:75.975,  sector:'',realizedPnl:-142.49, returnPct:-46.89,totalSell:161.41},
+  {id:18,ticker:'LULU', date:'2026-01-28',shares:10, sellPrice:149.649, buyPrice:161.005, sector:'',realizedPnl:-113.56, returnPct:-7.05, totalSell:1496.49},
+  {id:19,ticker:'ASML', date:'2026-01-28',shares:4,  sellPrice:1264.9575,buyPrice:639.175,sector:'',realizedPnl:2503.13, returnPct:97.90, totalSell:5059.83},
+];
+let TRADES=(()=>{
+  try{
+    const s=localStorage.getItem('jegr_trades');
+    if(s!==null)return JSON.parse(s);
+    const defaults=JSON.parse(JSON.stringify(TRADES_DEFAULT));
+    localStorage.setItem('jegr_trades',JSON.stringify(defaults));
+    return defaults;
+  }catch(e){return JSON.parse(JSON.stringify(TRADES_DEFAULT));}
+})();
+const saveTGT=()=>{try{localStorage.setItem('jegr_targets',JSON.stringify(TARGETS));}catch(e){}};
+const saveTRD=()=>{try{localStorage.setItem('jegr_trades',JSON.stringify(TRADES));}catch(e){}};
+
+/* ═══ GEO MAPPINGS ═══════════════════════════════════════ */
+const TICKER_ISO3={HIMS:'USA',ASTS:'USA',NBIS:'USA',RKLB:'USA',AMD:'USA',IREN:'USA',JD:'CHN',UUUU:'USA',DUOL:'USA',RDW:'USA',SNOW:'USA',BABA:'CHN',GOOGL:'USA',CRWV:'USA',HOOD:'USA',ALLR:'USA',CVS:'USA',DLO:'USA',UBER:'USA',NFLX:'USA',RDDT:'USA',SOFI:'USA',ONDS:'USA',TSLA:'USA',NVDA:'USA',OCGN:'USA','EBR:ARGX':'BEL','EBR:XIOR':'BEL','EBR:SIP':'BEL','EBR:AGS':'BEL','EBR:GIMB':'BEL','AMS:HAL':'NLD','AMS:SWRD':'NLD','AMS:FLOW':'NLD','FRA:RHM':'DEU','FRA:AFX':'DEU','EPA:BUR':'FRA','LON:IPDM':'GBR'};
+const ISO3_NAME=()=>({USA:T('geo_vs').replace(' Allocatie','').replace(' Allocation','').replace('-Allokation','').replace(' Asignación','').replace('Allocazione ','')==='VS'?'Verenigde Staten':T('geo_vs').includes('USA')?'USA':T('geo_vs').includes('EE.UU')?'EE.UU.':T('geo_vs').includes('USA')?'USA':'USA',CHN:'China',BEL:'België',NLD:'Nederland',DEU:'Deutschland',FRA:'France',GBR:'United Kingdom'});
+const CC_NAME={USA:'United States',CHN:'China',BEL:'België',NLD:'Nederland',DEU:'Deutschland',FRA:'France',GBR:'United Kingdom'};
+const CC_FLAG={USA:'🇺🇸',CHN:'🇨🇳',BEL:'🇧🇪',NLD:'🇳🇱',DEU:'🇩🇪',FRA:'🇫🇷',GBR:'🇬🇧'};
+
+/* ═══ PARSERS ════════════════════════════════════════════ */
+function eu(s){if(s==null)return null;s=String(s).trim().replace(/^"|"$/g,'');if(!s||s==='#N/A'||s==='#VALUE!'||s==='#REF!')return null;s=s.replace(/%/g,'').trim();if(/\d\.\d{3},/.test(s)||(s.includes('.')&&s.includes(',')&&s.indexOf('.')<s.indexOf(','))){s=s.replace(/\./g,'').replace(',','.');}else{s=s.replace(',','.');}const n=parseFloat(s);return isNaN(n)?null:n;}
+function csvLine(line){const out=[];let cur='',q=false;for(let i=0;i<line.length;i++){if(line[i]==='"'){q=!q;continue;}if(line[i]===','&&!q){out.push(cur);cur='';continue;}cur+=line[i];}out.push(cur);return out;}
+function parsePortfolio(text){
+  const lines=text.split(/\r?\n/);let hi=-1;
+  for(let i=0;i<lines.length;i++){if(lines[i].startsWith('Ticker,')){hi=i;break;}}
+  if(hi===-1)return null;
+  const kpis={};
+  for(let i=0;i<hi;i++){const c=csvLine(lines[i]);if(c[0]&&c[2])kpis[c[0].trim()]=c[2].trim().replace(/^"|"$/g,'');}
+  const positions=[],cashArr=[];
+  for(let i=hi+1;i<lines.length;i++){
+    const c=csvLine(lines[i]);const ticker=(c[0]||'').trim();if(!ticker)continue;
+    const obj={ticker,sector:(c[1]||'').trim(),industry:(c[2]||'').trim(),shares:eu(c[3]),avgPrice:eu(c[4]),curPrice:eu(c[5]),dayChangePct:eu(c[7]),purchEur:eu(c[11]),curEur:eu(c[15]),retEur:eu(c[17]),retPct:eu(c[18]),alloc:eu(c[19]),pe:eu(c[20]),val:(c[21]||'').trim().toLowerCase().replace(/^"|"$/g,'')};
+    if(ticker==='CASH')cashArr.push(obj);else positions.push(obj);
+  }
+  return{kpis,positions,cash:cashArr[0]||null};
+}
+
+/* ═══ STATE ══════════════════════════════════════════════ */
+let ALL=[],KPIS={},CASH=null,GEO=[];
+let activeFilter='all',sortKey='alloc',sortAsc=false;
+let activeISO=null,currentTab='overview',mapBuilt=false;
+
+/* ═══ FORMATTERS ══════════════════════════════════════════ */
+const fmtEur=n=>n==null?'—':'€'+Math.round(n).toLocaleString('nl-BE');
+const fmtNum=(n,d=2)=>n==null?'—':n.toLocaleString('nl-BE',{minimumFractionDigits:d,maximumFractionDigits:d});
+const sign=n=>n>0?'+':'';
+
+/* ═══ ENTRY ══════════════════════════════════════════════ */
+function loadData(input){
+  const data=(typeof input==='string')?parsePortfolio(input):input;
+  if(!data||!data.positions.length){alert('CSV kon niet worden gelezen.');return;}
+  ALL=data.positions;KPIS=data.kpis;CASH=data.cash;GEO=buildGeo(ALL);
+  document.getElementById('welcome').style.display='none';
+  document.getElementById('nav-tabs').style.display='flex';
+  document.body.classList.add('data-loaded');
+  document.getElementById('last-updated').textContent=new Date().toLocaleString('nl-BE',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  applyLang();
+  renderOverview();renderGeoKPIs();renderCountryList();renderSimulator();renderTrades();
+  showTab(currentTab);
+  setTimeout(renderPerformanceTimeline,300);
+  const totalPnl=eu(KPIS['Total Profit📈'])||ALL.reduce((s,p)=>s+(p.retEur||0),0);
+  if(totalPnl>0)setTimeout(launchConfetti,800);
+}
+function mobileSwitchTab(tab,btn){
+  document.querySelectorAll('#mobile-tabs .mtab').forEach(t=>t.classList.remove('active'));
+  btn.classList.add('active');
+  // Also sync desktop tabs
+  document.querySelectorAll('.ntab').forEach(t=>{
+    if(t.getAttribute('onclick')&&t.getAttribute('onclick').includes("'"+tab+"'"))t.classList.add('active');
+    else t.classList.remove('active');
+  });
+  showTab(tab);
+}
+function switchTab(tab,btn){document.querySelectorAll('.ntab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');syncMobileTabs(tab);showTab(tab);}
+function syncMobileTabs(tab){
+  document.querySelectorAll('#mobile-tabs .mtab').forEach(t=>{
+    if(t.getAttribute('onclick')&&t.getAttribute('onclick').includes("'"+tab+"'"))t.classList.add('active');
+    else t.classList.remove('active');
+  });
+}
+function showTab(tab){
+  currentTab=tab;
+  ['overview','geo','sim','trades','watchlist'].forEach(t=>document.getElementById('view-'+t).style.display=t===tab?'block':'none');
+  if(tab==='overview')setTimeout(renderHist,50);
+  if(tab==='geo'&&!mapBuilt&&ALL.length)buildMap();
+  if(tab==='watchlist')renderBuyPlan();
+}
+
+/* ═══════════════════════════════════════════════════════
+   OVERVIEW
+════════════════════════════════════════════════════════ */
+function renderOverview(){renderKPIOverview();renderDonut();renderValuation();renderAlloc();renderTable();renderPerformers();renderPerformanceTimeline();}
+
+function renderPerformanceTimeline(){
+  const canvas=document.getElementById('perf-timeline-canvas');
+  const totalEl=document.getElementById('perf-timeline-total');
+  if(!canvas||!TRADES.length)return;
+  const W=canvas.parentElement.offsetWidth||canvas.closest('.card')&&canvas.closest('.card').offsetWidth||window.innerWidth-48;
+  if(W<50){setTimeout(renderPerformanceTimeline,150);return;}
+
+  const sorted=[...TRADES].filter(t=>t.realizedPnl!==undefined).sort((a,b)=>new Date(a.date)-new Date(b.date));
+  if(!sorted.length)return;
+
+  const firstDate=new Date(sorted[0].date);
+  const startDate=new Date(firstDate.getFullYear(),0,1);
+  const points=[{date:startDate,cum:0,trade:null}];
+  let cum=0;
+  sorted.forEach(t=>{cum+=t.realizedPnl||0;points.push({date:new Date(t.date),cum:Math.round(cum*100)/100,trade:t});});
+
+  const totalPnl=cum;
+  if(totalEl){
+    totalEl.textContent=(totalPnl>=0?'+':'')+'€'+Math.round(totalPnl).toLocaleString('nl-BE');
+    totalEl.style.color=totalPnl>=0?'var(--green)':'var(--red)';
+  }
+
+  const dpr=window.devicePixelRatio||1;
+  const H=180;
+  canvas.width=W*dpr;canvas.height=H*dpr;
+  canvas.style.width=W+'px';canvas.style.height=H+'px';
+  const ctx=canvas.getContext('2d');
+  ctx.scale(dpr,dpr);
+
+  const PAD={top:16,right:20,bottom:32,left:56};
+  const CW=W-PAD.left-PAD.right;
+  const CH=H-PAD.top-PAD.bottom;
+
+  const minDate=points[0].date.getTime();
+  const maxDate=points[points.length-1].date.getTime();
+  const minVal=Math.min(0,...points.map(p=>p.cum));
+  const maxVal=Math.max(0,...points.map(p=>p.cum));
+  const valRange=Math.max(maxVal-minVal,1);
+  const pad=valRange*0.12;
+  const vMin=minVal-pad;const vMax=maxVal+pad;
+
+  const xOf=d=>PAD.left+((d.getTime()-minDate)/(maxDate-minDate||1))*CW;
+  const yOf=v=>PAD.top+CH-(((v-vMin)/(vMax-vMin))*CH);
+  const zero=yOf(0);
+
+  const grad=ctx.createLinearGradient(0,PAD.top,0,PAD.top+CH);
+  if(totalPnl>=0){grad.addColorStop(0,'rgba(34,197,94,.35)');grad.addColorStop(1,'rgba(34,197,94,.02)');}
+  else{grad.addColorStop(0,'rgba(239,68,68,.02)');grad.addColorStop(1,'rgba(239,68,68,.3)');}
+
+  ctx.beginPath();ctx.moveTo(PAD.left,zero);ctx.lineTo(PAD.left+CW,zero);
+  ctx.strokeStyle='rgba(255,255,255,.08)';ctx.lineWidth=1;ctx.stroke();
+
+  ctx.beginPath();
+  ctx.moveTo(xOf(points[0].date),zero);
+  points.forEach(p=>ctx.lineTo(xOf(p.date),yOf(p.cum)));
+  ctx.lineTo(xOf(points[points.length-1].date),zero);
+  ctx.closePath();ctx.fillStyle=grad;ctx.fill();
+
+  ctx.beginPath();
+  ctx.moveTo(xOf(points[0].date),yOf(points[0].cum));
+  for(let i=1;i<points.length;i++){
+    const x0=xOf(points[i-1].date),y0=yOf(points[i-1].cum);
+    const x1=xOf(points[i].date),y1=yOf(points[i].cum);
+    const cpx=(x0+x1)/2;
+    ctx.bezierCurveTo(cpx,y0,cpx,y1,x1,y1);
+  }
+  const lineGrad=ctx.createLinearGradient(PAD.left,0,PAD.left+CW,0);
+  lineGrad.addColorStop(0,'#3b82f6');lineGrad.addColorStop(1,'#2dd4bf');
+  ctx.strokeStyle=lineGrad;ctx.lineWidth=2.5;ctx.lineJoin='round';ctx.stroke();
+
+  points.forEach(p=>{
+    if(!p.trade)return;
+    const x=xOf(p.date),y=yOf(p.cum);
+    ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);
+    ctx.fillStyle=(p.trade.realizedPnl||0)>=0?'#22c55e':'#ef4444';
+    ctx.lineWidth=1.5;ctx.fill();
+  });
+
+  ctx.fillStyle='rgba(122,134,153,.7)';ctx.font='10px Outfit,sans-serif';ctx.textAlign='center';
+  const months=['Jan','Feb','Mrt','Apr','Mei','Jun','Jul','Aug','Sep','Okt','Nov','Dec'];
+  for(let m=0;m<12;m++){
+    const d=new Date(firstDate.getFullYear(),m,1);
+    if(d.getTime()<minDate||d.getTime()>maxDate+86400000*30)continue;
+    ctx.fillText(months[m],xOf(d),H-10);
+  }
+
+  ctx.textAlign='right';
+  [vMin,0,vMax].forEach(v=>{
+    const y=yOf(v);if(y<PAD.top-5||y>H-PAD.bottom+5)return;
+    ctx.fillStyle='rgba(122,134,153,.7)';
+    ctx.fillText((v>=0?'+':'')+'€'+Math.round(v).toLocaleString('nl-BE'),PAD.left-8,y+4);
+  });
+
+  canvas.onmousemove=canvas.ontouchmove=function(e){
+    const rect=canvas.getBoundingClientRect();
+    const cx=(e.touches?e.touches[0].clientX:e.clientX)-rect.left;
+    const tt=document.getElementById('perf-tooltip');if(!tt)return;
+    let best=null,bestDist=9999;
+    points.forEach(p=>{if(!p.trade)return;const d=Math.abs(xOf(p.date)-cx);if(d<bestDist){bestDist=d;best=p;}});
+    if(best&&bestDist<30){
+      const pnl=best.trade.realizedPnl||0;
+      const col=pnl>=0?'#22c55e':'#ef4444';
+      tt.innerHTML='<div style="font-weight:700;color:var(--text)">'+best.trade.ticker+'</div>'
+        +'<div style="color:var(--muted)">'+best.date.toLocaleDateString('nl-BE')+'</div>'
+        +'<div style="color:'+col+';font-weight:700">'+(pnl>=0?'+':'')+'€'+Math.round(pnl).toLocaleString('nl-BE')+'</div>'
+        +'<div style="color:var(--muted);font-size:.68rem">Cumulatief: '+(best.cum>=0?'+':'')+'€'+Math.round(best.cum).toLocaleString('nl-BE')+'</div>';
+      let lx=xOf(best.date)+10;if(lx+160>W)lx=xOf(best.date)-170;
+      tt.style.left=lx+'px';tt.style.top=(yOf(best.cum)-30)+'px';tt.style.display='block';
+    }else{tt.style.display='none';}
+  };
+  canvas.onmouseleave=()=>{const tt=document.getElementById('perf-tooltip');if(tt)tt.style.display='none';};
+}
+function renderKPIOverview(){
+  const tv=eu(KPIS['Total Value (EUR)💰'])||0,tp=eu(KPIS['Total Profit📈'])||0,tpPct=KPIS['Total Profit (%)']||'—',cr=KPIS['Cash Ratio 💵']||'—',fx=KPIS['Wisselkoers USD/EUR']||'—';
+  const win=ALL.filter(p=>p.retPct!==null&&p.retPct>0).length,los=ALL.filter(p=>p.retPct!==null&&p.retPct<0).length;
+  const wr=(win+los)>0?Math.round(win/(win+los)*100):0;
+  const realized=TRADES.reduce((s,tr)=>s+(tr.realizedPnl||0),0);
+
+  // Day change KPI
+  const dayChangeRaw=KPIS['Day Change Portfolio (%)']||KPIS['Portfolio Day Change 📅']||'';
+  const dayChangePct=parseFloat((dayChangeRaw||'').replace('%','').replace(',','.').replace(/^(-?)0+(\d)/,'$1$2'));
+  // Calculate EUR day change from positions
+  const dayChangeEur=ALL.reduce((s,p)=>{
+    if(p.dayChangePct!==null&&p.curEur>0) return s+((p.dayChangePct/100)*p.curEur);
+    return s;
+  },0);
+  const dayChangeKpi=dayChangeRaw
+    ?`<div class="kpi k-${dayChangePct>=0?'green':'red'}">
+        <div class="kpi-label">${T('kpi_day')}</div>
+        <div class="kpi-value ${dayChangePct>=0?'green':'red'}">${dayChangeEur!==0?(dayChangeEur>=0?'+':'')+fmtEur(dayChangeEur):(dayChangePct>=0?'+':'')+dayChangeRaw}</div>
+        <div class="kpi-sub">${dayChangePct>=0?'+':''}${dayChangeRaw} ${T('kpi_day_sub')}</div>
+      </div>`
+    :'';
+
+  const kpi5=TRADES.length>0
+    ?`<div class="kpi k-green"><div class="kpi-label">${T('kpi_realized')}</div><div class="kpi-value ${realized>=0?'green':'red'}">${realized>=0?'+':''}${fmtEur(realized)}</div><div class="kpi-sub">${TRADES.length} ${T('tr_history').toLowerCase()}</div></div>`
+    :`<div class="kpi k-amber"><div class="kpi-label">${T('kpi_fx')}</div><div class="kpi-value amber">${fx}</div><div class="kpi-sub">${T('kpi_rate')}</div></div>`;
+  document.getElementById('kpi-overview').innerHTML=`
+    <div class="kpi k-blue"><div class="kpi-label">${T('kpi_total')}</div><div class="kpi-value blue">${fmtEur(tv)}</div><div class="kpi-sub">${ALL.length} ${T('kpi_pos')}</div></div>
+    <div class="kpi k-${tp>=0?'green':'red'}"><div class="kpi-label">${T('kpi_pnl')}</div><div class="kpi-value ${tp>=0?'green':'red'}">${tp>=0?'+':''}${fmtEur(tp)}</div><div class="kpi-sub">${tpPct} ${T('kpi_totret')}</div></div>
+    <div class="kpi k-teal"><div class="kpi-label">${T('kpi_cash')}</div><div class="kpi-value teal">${cr}</div><div class="kpi-sub">${CASH?fmtEur(CASH.curEur):'—'} ${T('kpi_avail')}</div></div>
+    <div class="kpi k-${wr>=50?'green':'red'}"><div class="kpi-label">${T('kpi_winrate')}</div><div class="kpi-value ${wr>=50?'green':'red'}">${wr}%</div><div class="kpi-sub">${win} ${T('kpi_win')} · ${los} ${T('kpi_los')}</div></div>
+    ${dayChangeKpi}
+    ${kpi5}`;
+}
+function renderDonut(){
+  const map={};ALL.forEach(p=>{const s=p.sector||'Other';map[s]=(map[s]||0)+(p.curEur||0);});
+  const sorted=Object.entries(map).sort((a,b)=>b[1]-a[1]),total=sorted.reduce((s,[,v])=>s+v,0);
+  const svg=document.getElementById('donut-svg');svg.innerHTML='';
+  const cx=65,cy=65,R=58,ri=37;let a=-Math.PI/2;
+  sorted.forEach(([,val],i)=>{if(val<=0)return;const sw=val/total*2*Math.PI,a2=a+sw,lg=sw>Math.PI?1:0,col=PAL[i%PAL.length];const mk=(r,ang)=>[cx+r*Math.cos(ang),cy+r*Math.sin(ang)];const[ox1,oy1]=mk(R,a),[ox2,oy2]=mk(R,a2),[ix1,iy1]=mk(ri,a),[ix2,iy2]=mk(ri,a2);const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',`M${ix1},${iy1}L${ox1},${oy1}A${R},${R} 0 ${lg},1 ${ox2},${oy2}L${ix2},${iy2}A${ri},${ri} 0 ${lg},0 ${ix1},${iy1}Z`);p.setAttribute('fill',col);p.setAttribute('stroke','#161b26');p.setAttribute('stroke-width','2');svg.appendChild(p);a=a2;});
+  const tx=(t,y,fs,fill,fw='700')=>{const el=document.createElementNS('http://www.w3.org/2000/svg','text');el.setAttribute('x',cx);el.setAttribute('y',y);el.setAttribute('text-anchor','middle');el.setAttribute('fill',fill);el.setAttribute('font-size',fs);el.setAttribute('font-family','Outfit,sans-serif');el.setAttribute('font-weight',fw);el.textContent=t;svg.appendChild(el);};
+  tx(sorted.length,62,15,'#dce4f0');tx(T('geo_countries'),76,9,'#7a8699','400');
+  document.getElementById('leg').innerHTML=sorted.map(([sec,val],i)=>`<div class="leg-row"><div class="leg-dot" style="background:${PAL[i%PAL.length]}"></div><span class="leg-name">${sec}</span><span class="leg-pct">${(val/total*100).toFixed(1)}%</span></div>`).join('');
+}
+function renderValuation(){
+  const cnt={overvalued:0,fair:0,undervalued:0,other:0};
+  ALL.forEach(p=>{if(p.val==='overvalued')cnt.overvalued++;else if(p.val==='fair')cnt.fair++;else if(p.val==='undervalued')cnt.undervalued++;else cnt.other++;});
+  const n=ALL.length||1;
+  document.getElementById('val-rows').innerHTML=[
+    {lbl:T('val_over'),key:'overvalued',col:'var(--red)',cls:'neg'},
+    {lbl:T('val_fair'),key:'fair',col:'var(--blue)',cls:''},
+    {lbl:T('val_under'),key:'undervalued',col:'var(--green)',cls:'pos'},
+    {lbl:T('val_none'),key:'other',col:'var(--faint)',cls:''},
+  ].map(r=>{const c=cnt[r.key],pct=Math.round(c/n*100);return`<div class="val-row-item"><div class="val-row-hd"><span class="val-row-name ${r.cls}">${r.lbl}</span><span class="val-row-cnt">${c} · ${pct}%</span></div><div class="val-track"><div class="val-fill" style="width:${pct}%;background:${r.col}"></div></div></div>`;}).join('');
+}
+function renderHist(){
+  const canvas=document.getElementById('hist-canvas');const W=Math.max(100,canvas.parentElement.clientWidth-44);canvas.width=W;canvas.height=160;const ctx=canvas.getContext('2d');ctx.clearRect(0,0,W,160);
+  const data=ALL.filter(p=>p.retPct!==null).sort((a,b)=>b.retPct-a.retPct);if(!data.length)return;
+  const maxPos=Math.max(...data.map(p=>p.retPct),1);
+  const maxNeg=Math.min(...data.map(p=>p.retPct),0);
+  const maxAbs=Math.max(...data.map(p=>Math.abs(p.retPct)),1);
+  const bw=Math.max(3,Math.floor((W-20)/data.length)-2),mid=80,gap=bw+2,startX=(W-data.length*gap)/2;
+  ctx.strokeStyle='rgba(255,255,255,.08)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(0,mid);ctx.lineTo(W,mid);ctx.stroke();
+  data.forEach((p,i)=>{const bh=Math.max(2,Math.abs(p.retPct)/maxAbs*(mid-8)),x=startX+i*gap;ctx.fillStyle=p.retPct>=0?'rgba(34,197,94,.72)':'rgba(239,68,68,.72)';if(p.retPct>=0)ctx.fillRect(x,mid-bh,bw,bh);else ctx.fillRect(x,mid,bw,bh);});
+  ctx.fillStyle='#7a8699';ctx.font='9px JetBrains Mono,monospace';ctx.textAlign='left';
+  ctx.fillText('+'+maxPos.toFixed(0)+'%',2,12);
+  ctx.fillText(maxNeg.toFixed(0)+'%',2,155);
+}
+function renderAlloc(){
+  const canvas=document.getElementById('alloc-bubble-canvas');
+  if(!canvas||!ALL.length)return;
+  const W=canvas.parentElement.offsetWidth||300;
+  const H=Math.round(W*0.95);
+  const dpr=window.devicePixelRatio||1;
+  canvas.width=W*dpr;canvas.height=H*dpr;
+  canvas.style.width=W+'px';canvas.style.height=H+'px';
+  const ctx=canvas.getContext('2d');
+  ctx.scale(dpr,dpr);
+
+  // Build items — group positions <1.2% into Overige
+  const sorted=[...ALL].filter(p=>p.ticker&&(p.alloc||0)>0).sort((a,b)=>(b.alloc||0)-(a.alloc||0));
+  const THRESHOLD=1.2;
+  const main=sorted.filter(p=>(p.alloc||0)>=THRESHOLD);
+  const small=sorted.filter(p=>(p.alloc||0)<THRESHOLD);
+  const smallTotal=small.reduce((s,p)=>s+(p.alloc||0),0);
+  const totalAlloc=sorted.reduce((s,p)=>s+(p.alloc||0),0);
+
+  let items=main.map((p,i)=>({p,val:(p.alloc||0)/totalAlloc,col:PAL[i%PAL.length]}));
+  if(smallTotal>0) items.push({p:{ticker:'Overige',sector:small.length+' posities',alloc:smallTotal,curEur:null,retPct:null},val:smallTotal/totalAlloc,col:'#4b5563'});
+
+  // Correct squarified treemap
+  function worst(row,side){
+    const s=row.reduce((a,b)=>a+b,0);
+    return Math.max(...row.map(r=>Math.max(side*side*r/(s*s),s*s/(side*side*r))));
+  }
+  function squarify(data,x,y,w,h){
+    if(!data.length)return[];
+    const area=w*h;
+    const vals=data.map(d=>d.val*area);
+    const rects=[];
+    let i=0;
+    let rx=x,ry=y,rw=w,rh=h;
+    while(i<vals.length){
+      const side=Math.min(rw,rh);
+      let row=[vals[i]];
+      let j=i+1;
+      while(j<vals.length){
+        const next=[...row,vals[j]];
+        if(worst(next,side)<=worst(row,side)||row.length===0){row=next;j++;}
+        else break;
+      }
+      // Lay out row
+      const rowSum=row.reduce((a,b)=>a+b,0);
+      const thick=rowSum/(side);
+      let off=rw>=rh?ry:rx;
+      for(let k=0;k<row.length;k++){
+        const len=row[k]/rowSum*side;
+        if(rw>=rh) rects.push({item:data[i+k],x:rx,y:off,w:thick,h:len});
+        else        rects.push({item:data[i+k],x:off,y:ry,w:len, h:thick});
+        off+=len;
+      }
+      if(rw>=rh){rx+=thick;rw-=thick;}
+      else      {ry+=thick;rh-=thick;}
+      i=j;
+    }
+    return rects;
+  }
+
+  const rects=squarify(items,0,0,W,H);
+
+  // Draw
+  ctx.clearRect(0,0,W,H);
+  const GAP=3;
+  rects.forEach(({item,x,y,w,h})=>{
+    const rx=x+GAP/2,ry=y+GAP/2,rw=Math.max(0,w-GAP),rh=Math.max(0,h-GAP);
+    if(rw<2||rh<2)return;
+    const grad=ctx.createLinearGradient(rx,ry,rx+rw,ry+rh);
+    grad.addColorStop(0,item.col+'ee');grad.addColorStop(1,item.col+'88');
+    ctx.beginPath();roundRect(ctx,rx,ry,rw,rh,6);
+    ctx.fillStyle=grad;ctx.fill();
+    ctx.beginPath();roundRect(ctx,rx,ry,rw,rh,6);
+    ctx.strokeStyle=item.col+'99';ctx.lineWidth=1;ctx.stroke();
+    if(rw>30&&rh>22){
+      ctx.save();
+      ctx.beginPath();roundRect(ctx,rx,ry,rw,rh,6);ctx.clip();
+      ctx.textAlign='center';ctx.textBaseline='middle';
+      const fs=Math.max(9,Math.min(rw/5,rh/3,15));
+      ctx.font=`700 ${fs}px Outfit,sans-serif`;
+      ctx.fillStyle='rgba(255,255,255,.95)';
+      if(rh>42){
+        ctx.fillText(item.p.ticker.slice(0,6),rx+rw/2,ry+rh/2-fs*0.6);
+        ctx.font=`500 ${Math.max(7,fs*0.75)}px Outfit,sans-serif`;
+        ctx.fillStyle='rgba(255,255,255,.7)';
+        ctx.fillText((item.p.alloc||0).toFixed(1)+'%',rx+rw/2,ry+rh/2+fs*0.75);
+      }else{
+        ctx.fillText(item.p.ticker.slice(0,4),rx+rw/2,ry+rh/2);
+      }
+      ctx.restore();
+    }
+  });
+
+  canvas._rects=rects;
+  function handleMove(e){
+    const rect=canvas.getBoundingClientRect();
+    const mx=(e.touches?e.touches[0].clientX:e.clientX)-rect.left;
+    const my=(e.touches?e.touches[0].clientY:e.clientY)-rect.top;
+    const tt=document.getElementById('alloc-bubble-tt');if(!tt)return;
+    const hit=rects.find(({x,y,w,h})=>mx>=x&&mx<=x+w&&my>=y&&my<=y+h);
+    if(hit){
+      const p=hit.item.p;const isOverige=p.ticker==='Overige';
+      const rc=(p.retPct||0)>=0?'var(--green)':'var(--red)';
+      tt.innerHTML=`<div style="font-weight:700;color:${hit.item.col}">${p.ticker}</div>`
+        +`<div style="color:var(--muted);font-size:.68rem">${p.sector||'—'}</div>`
+        +`<div style="margin-top:4px">Allocatie: <b>${(p.alloc||0).toFixed(2)}%</b></div>`
+        +(isOverige?'':(`<div>Waarde: <b>${fmtEur(p.curEur)}</b></div>`
+        +`<div>Rendement: <b style="color:${rc}">${p.retPct!==null?(p.retPct>=0?'+':'')+p.retPct.toFixed(2)+'%':'—'}</b></div>`));
+      let lx=mx+12;if(lx+190>W)lx=mx-200;
+      tt.style.left=Math.max(0,lx)+'px';tt.style.top=Math.max(0,my-50)+'px';tt.style.display='block';
+    }else tt.style.display='none';
+  }
+  canvas.onmousemove=handleMove;
+  canvas.ontouchmove=e=>{e.preventDefault();handleMove(e);};
+  canvas.onmouseleave=canvas.ontouchend=()=>{const tt=document.getElementById('alloc-bubble-tt');if(tt)tt.style.display='none';};
+}
+
+function roundRect(ctx,x,y,w,h,r){
+  r=Math.min(r,w/2,h/2);
+  ctx.beginPath();
+  ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.arcTo(x+w,y,x+w,y+r,r);
+  ctx.lineTo(x+w,y+h-r);ctx.arcTo(x+w,y+h,x+w-r,y+h,r);
+  ctx.lineTo(x+r,y+h);ctx.arcTo(x,y+h,x,y+h-r,r);
+  ctx.lineTo(x,y+r);ctx.arcTo(x,y,x+r,y,r);
+  ctx.closePath();
+}
+function renderTable(){
+  let data=[...ALL];
+  if(activeFilter==='winners')data=data.filter(p=>(p.retPct||0)>0);
+  if(activeFilter==='losers')data=data.filter(p=>(p.retPct||0)<0);
+  if(activeFilter==='undervalued')data=data.filter(p=>p.val==='undervalued');
+  data.sort((a,b)=>{let va=a[sortKey]??null,vb=b[sortKey]??null;if(va===null)va=sortAsc?Infinity:-Infinity;if(vb===null)vb=sortAsc?Infinity:-Infinity;if(typeof va==='string')va=va.toLowerCase();if(typeof vb==='string')vb=vb.toLowerCase();return sortAsc?(va<vb?-1:va>vb?1:0):(va>vb?-1:va<vb?1:0);});
+  const pc=document.getElementById('pos-count');if(pc)pc.textContent=data.length;
+  const maxAbsRet=Math.max(...data.map(p=>Math.abs(p.retEur||0)),1);
+  document.getElementById('tbl-body').innerHTML=data.map((p,i)=>{const col=PAL[i%PAL.length],ini=p.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||p.ticker.slice(0,2).toUpperCase();const rc=p.retPct===null?'neu':p.retPct>0?'pos':'neg';const vcls=p.val==='overvalued'?'v-over':p.val==='fair'?'v-fair':p.val==='undervalued'?'v-under':'v-na';const vlbl=(!p.val||p.val==='not applicable'||p.val==='n/a')?'N/A':p.val;
+    const pnlAbs=Math.abs(p.retEur||0);const pnlIntensity=pnlAbs/maxAbsRet;const pnlCls=p.retEur===null?'':p.retEur>0?(pnlIntensity>0.5?'pnl-heat-pos-strong':'pnl-heat-pos'):(pnlIntensity>0.5?'pnl-heat-neg-strong':'pnl-heat-neg');
+    return`<tr><td><div class="ticker-cell"><div class="t-ico" style="background:${col};color:#000">${ini}</div><div><div class="t-sym">${p.ticker}</div><div class="t-ind">${p.industry||''}</div></div></div></td><td style="color:var(--muted);font-size:.72rem">${p.sector||'—'}</td><td class="mono">${p.shares??'—'}</td><td class="mono">${fmtNum(p.avgPrice)}</td><td class="mono">${fmtNum(p.curPrice)}</td><td class="mono">${fmtEur(p.curEur)}</td><td class="mono ${rc}"><span class="${pnlCls}">${p.retEur!==null?sign(p.retEur)+fmtEur(p.retEur):'—'}</span></td><td class="mono ${rc}"><span class="${pnlCls}">${p.retPct!==null?sign(p.retPct)+p.retPct.toFixed(2)+'%':'—'}</span></td><td class="mono">${p.alloc!==null?p.alloc.toFixed(2)+'%':'—'}</td><td class="mono" style="color:var(--muted)">${p.pe!==null?p.pe.toFixed(1):'—'}</td><td><span class="v-badge ${vcls}">${vlbl}</span></td></tr>`;}).join('');
+}
+function doSort(key){if(sortKey===key)sortAsc=!sortAsc;else{sortKey=key;sortAsc=false;}renderTable();}
+function setFilter(f,btn){activeFilter=f;document.querySelectorAll('.ftab').forEach(t=>t.classList.remove('on'));btn.classList.add('on');renderTable();}
+function renderPerformers(){
+  const valid=ALL.filter(p=>p.retPct!==null).sort((a,b)=>b.retPct-a.retPct);
+  const row=(p,i,good)=>{const col=PAL[i%PAL.length],ini=p.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'?';return`<div class="perf-row"><span class="perf-rank">#${i+1}</span><div class="perf-ico" style="background:${col};color:#000">${ini}</div><span class="perf-sym">${p.ticker}</span><span class="perf-eur">${p.curEur!==null?fmtEur(p.curEur):''}</span><span class="mono ${good?'pos':'neg'}">${p.retPct>=0?'+':''}${p.retPct.toFixed(1)}%</span></div>`;};
+  document.getElementById('top-list').innerHTML=valid.slice(0,5).map((p,i)=>row(p,i,true)).join('');
+  document.getElementById('bot-list').innerHTML=valid.slice(-5).reverse().map((p,i)=>row(p,i,false)).join('');
+}
+
+/* ═══════════════════════════════════════════════════════
+   GEO
+════════════════════════════════════════════════════════ */
+function buildGeo(positions){const map={};positions.forEach(p=>{const cc=TICKER_ISO3[p.ticker];if(!cc)return;if(!map[cc])map[cc]={code:cc,tickers:[],totalEur:0,totalAlloc:0};map[cc].tickers.push(p);map[cc].totalEur+=(p.curEur||0);map[cc].totalAlloc+=(p.alloc||0);});return Object.values(map).sort((a,b)=>b.totalAlloc-a.totalAlloc);}
+function renderGeoKPIs(){
+  const tv=eu(KPIS['Total Value (EUR)💰'])||0,countries=new Set(ALL.map(p=>TICKER_ISO3[p.ticker]).filter(Boolean)).size;
+  const usAlloc=GEO.find(g=>g.code==='USA')?.totalAlloc||0,euAlloc=GEO.filter(g=>['BEL','NLD','DEU','FRA','GBR'].includes(g.code)).reduce((s,g)=>s+g.totalAlloc,0),asiaAlloc=GEO.filter(g=>g.code==='CHN').reduce((s,g)=>s+g.totalAlloc,0);
+  document.getElementById('kpi-geo').innerHTML=`<div class="kpi k-blue"><div class="kpi-label">${T('kpi_total')}</div><div class="kpi-value blue">${fmtEur(tv)}</div><div class="kpi-sub">${ALL.length} ${T('kpi_pos').replace('+ cash','')}</div></div><div class="kpi k-teal"><div class="kpi-label">${T('geo_countries')}</div><div class="kpi-value teal">${countries}</div><div class="kpi-sub">${T('geo_spread')}</div></div><div class="kpi k-amber"><div class="kpi-label">${T('geo_vs')}</div><div class="kpi-value amber">${usAlloc.toFixed(1)}%</div><div class="kpi-sub">${T('geo_dom')}</div></div><div class="kpi k-green"><div class="kpi-label">${T('geo_eu')}</div><div class="kpi-value green">${euAlloc.toFixed(1)}%</div><div class="kpi-sub">BE+NL+DE+FR+GB</div></div><div class="kpi k-blue"><div class="kpi-label">${T('geo_asia')}</div><div class="kpi-value blue">${asiaAlloc.toFixed(1)}%</div><div class="kpi-sub">China</div></div>`;
+}
+function buildMap(){
+  if(mapBuilt)return;
+  const loading=document.getElementById('map-loading'),svg=document.getElementById('map-svg');
+  d3.json('https://unpkg.com/world-atlas@2/countries-110m.json').then(world=>{
+    loading.style.display='none';svg.style.display='block';
+    const W=svg.parentElement.clientWidth||700,H=Math.round(W*0.54);
+    svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('width',W);svg.setAttribute('height',H);
+    const projection=d3.geoNaturalEarth1().scale(W/6.3).translate([W/2,H/2]);
+    const path=d3.geoPath().projection(projection);
+    const countries=topojson.feature(world,world.objects.countries);
+    const NUM_ISO3={840:'USA',156:'CHN',56:'BEL',528:'NLD',276:'DEU',250:'FRA',826:'GBR'};
+    const geoMap={};GEO.forEach(g=>geoMap[g.code]=g);
+    const maxAlloc=GEO[0]?.totalAlloc||1;
+    document.getElementById('legend-max').textContent=maxAlloc.toFixed(1)+'%';
+    const colorScale=d3.scaleSequential().domain([0,maxAlloc]).interpolator(d3.interpolate('#1a3a6b','#93c5fd'));
+    const d3svg=d3.select('#map-svg');
+    d3svg.append('path').datum(d3.geoGraticule()()).attr('d',path).attr('fill','none').attr('stroke','rgba(255,255,255,0.04)').attr('stroke-width',.4);
+    d3svg.selectAll('.country').data(countries.features).enter().append('path').attr('class','country').attr('d',path)
+    .each(function(d){const iso3=NUM_ISO3[+d.id];const g=iso3?geoMap[iso3]:null;if(g){d3.select(this).style('fill',colorScale(g.totalAlloc)).classed('has-data',true).attr('data-iso3',iso3);}})
+    .on('mouseenter',function(event,d){const iso3=NUM_ISO3[+d.id];const g=iso3?geoMap[iso3]:null;if(!g)return;const tt=document.getElementById('tooltip');tt.querySelector('.tt-country').textContent=(CC_FLAG[iso3]||'')+' '+(CC_NAME[iso3]||iso3);tt.querySelector('.tt-pct').textContent=g.totalAlloc.toFixed(2)+'%';tt.querySelector('.tt-rows').innerHTML=g.tickers.map(t=>`<div class="tt-row"><span class="tt-sym">${t.ticker}</span><span class="tt-eur">${t.curEur!==null?fmtEur(t.curEur):''}</span><span class="${t.retPct>0?'pos':t.retPct<0?'neg':'neu'}">${t.retPct!==null?(t.retPct>0?'+':'')+t.retPct.toFixed(1)+'%':'—'}</span></div>`).join('');tt.style.display='block';moveTT(event);})
+    .on('mousemove',moveTT).on('mouseleave',()=>{document.getElementById('tooltip').style.display='none';}).on('click',function(event,d){const iso3=NUM_ISO3[+d.id];if(iso3&&geoMap[iso3])selectCountry(iso3);});
+    d3svg.append('path').datum({type:'Sphere'}).attr('d',path).attr('fill','none').attr('stroke','rgba(255,255,255,0.06)').attr('stroke-width',.8);
+    mapBuilt=true;
+  }).catch(()=>{loading.innerHTML=`<span style="color:var(--red)">${T('map_err')}</span>`;});
+}
+function moveTT(event){const tt=document.getElementById('tooltip');tt.style.left=Math.min(event.clientX+14,window.innerWidth-215)+'px';tt.style.top=Math.max(event.clientY-10,8)+'px';}
+function renderCountryList(){
+  const max=GEO[0]?.totalAlloc||1;
+  document.getElementById('country-list').innerHTML=GEO.map(g=>`<div class="ci ${activeISO===g.code?'active':''}" onclick="selectCountry('${g.code}')"><div class="ci-top"><span class="ci-flag">${CC_FLAG[g.code]||'🌍'}</span><span class="ci-name">${CC_NAME[g.code]||g.code}</span><span class="ci-pct">${g.totalAlloc.toFixed(2)}%</span></div><div class="ci-bar"><div class="ci-fill" style="width:${g.totalAlloc/max*100}%"></div></div><div class="ci-ticks">${g.tickers.map(t=>`<span class="ci-tick">${t.ticker}</span>`).join('')}</div></div>`).join('');
+}
+function selectCountry(iso3){
+  activeISO=activeISO===iso3?null:iso3;
+  d3.selectAll('#map-svg .country').classed('selected',false);
+  if(activeISO)d3.selectAll(`#map-svg [data-iso3="${activeISO}"]`).classed('selected',true);
+  renderCountryList();
+  const dp=document.getElementById('dp');if(!activeISO){dp.style.display='none';return;}
+  const g=GEO.find(x=>x.code===activeISO);if(!g){dp.style.display='none';return;}
+  dp.style.display='block';
+  document.getElementById('dp-name').textContent=(CC_FLAG[activeISO]||'')+' '+(CC_NAME[activeISO]||activeISO);
+  document.getElementById('dp-pct').textContent=g.totalAlloc.toFixed(2)+'%';
+  document.getElementById('dp-rows').innerHTML=[...g.tickers].sort((a,b)=>(b.curEur||0)-(a.curEur||0)).map(t=>`<div class="dp-row"><span class="dp-sym">${t.ticker}</span><span class="dp-val">${t.curEur!==null?fmtEur(t.curEur):'—'}</span><span class="dp-ret ${t.retPct===null?'neu':t.retPct>0?'pos':'neg'}">${t.retPct!==null?(t.retPct>0?'+':'')+t.retPct.toFixed(1)+'%':'—'}</span></div>`).join('');
+}
+
+/* ═══════════════════════════════════════════════════════
+   SIMULATOR
+════════════════════════════════════════════════════════ */
+function renderSimulator(){
+  const sorted=[...ALL].sort((a,b)=>(b.curEur||0)-(a.curEur||0));
+  const totalCur=ALL.reduce((s,p)=>s+(p.curEur||0),0);
+  document.getElementById('sim-body').innerHTML=sorted.map((p,i)=>{
+    const col=PAL[i%PAL.length],ini=p.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'??';
+    const tv=TARGETS[p.ticker],upside=tv&&p.curPrice?((tv-p.curPrice)/p.curPrice*100):null;
+    const gain=tv&&p.shares&&p.curPrice?(tv-p.curPrice)*p.shares:null;
+    const newVal=tv&&p.shares?tv*p.shares:null;
+    const barPct=upside?Math.min(Math.abs(upside),100):0,barCol=upside===null?'var(--faint)':upside>0?'var(--green)':'var(--red)';
+    return`<tr><td><div class="ticker-cell"><div class="t-ico" style="background:${col};color:#000">${ini}</div><span class="t-sym">${p.ticker}</span></div></td><td style="color:var(--muted);font-size:.72rem">${p.sector||'—'}</td><td class="mono">${p.shares??'—'}</td><td class="mono">${fmtNum(p.curPrice)}</td><td><input class="target-input" type="number" step="0.01" min="0" value="${tv||''}" placeholder="—" data-ticker="${p.ticker}" onchange="setTarget('${p.ticker}',this.value)"></td><td class="mono ${upside===null?'neu':upside>0?'pos':'neg'}">${upside!==null?(upside>0?'+':'')+upside.toFixed(1)+'%':'—'}</td><td class="mono ${gain===null?'neu':gain>0?'pos':'neg'}">${gain!==null?sign(gain)+fmtEur(gain):'—'}</td><td class="mono">${newVal!==null?fmtEur(newVal):'—'}</td><td><div class="upside-bar-wrap"><div class="upside-bar-track"><div class="upside-bar-fill" style="width:${barPct}%;background:${barCol}"></div></div></div></td></tr>`;
+  }).join('');
+  updateSimSummary(totalCur);
+}
+function setTarget(ticker,val){const n=parseFloat(String(val).replace(',','.'));if(!isNaN(n)&&n>0)TARGETS[ticker]=n;else delete TARGETS[ticker];saveTGT();updateSimSummary(ALL.reduce((s,p)=>s+(p.curEur||0),0));}
+function clearTargets(){TARGETS={};saveTGT();renderSimulator();}
+function updateSimSummary(totalCur){
+  let totalGain=0,count=0;const gainList=[];
+  ALL.forEach(p=>{const tv=TARGETS[p.ticker];if(!tv||!p.curPrice||!p.shares)return;const gain=(tv-p.curPrice)*p.shares,upside=(tv-p.curPrice)/p.curPrice*100;totalGain+=gain;count++;gainList.push({ticker:p.ticker,gain,upside});});
+  gainList.sort((a,b)=>b.upside-a.upside);
+  const el=document.getElementById('sim-total-gain'),sub=document.getElementById('sim-total-sub');
+  if(count===0){el.textContent='—';el.style.color='var(--muted)';sub.textContent=T('sim_fill_hint');}
+  else{el.textContent=(totalGain>=0?'+':'')+fmtEur(totalGain);el.style.color=totalGain>=0?'var(--green)':'var(--red)';const newTotal=totalCur+totalGain,pct=totalCur>0?(totalGain/totalCur*100):0;sub.textContent=`${count} ${count===1?T('sim_filled1'):T('sim_filledN')} · ${T('sim_new_total')}: ${fmtEur(newTotal)} (${pct>=0?'+':''}${pct.toFixed(1)}%)`;}
+  const kpiBest=gainList[0];
+  document.getElementById('sim-kpis').innerHTML=`<div class="kpi k-purple"><div class="kpi-label">${T('sim_kpi_filled')}</div><div class="kpi-value purple">${count}</div><div class="kpi-sub">${T('kpi_pos').split('+')[0].trim()}: ${ALL.length}</div></div><div class="kpi k-amber"><div class="kpi-label">${T('sim_kpi_upside')}</div><div class="kpi-value amber">${kpiBest?'+'+kpiBest.upside.toFixed(1)+'%':'—'}</div><div class="kpi-sub">${kpiBest?kpiBest.ticker:T('sim_no_targets')}</div></div><div class="kpi k-${count===0?'teal':totalGain>=0?'green':'red'}"><div class="kpi-label">${T('sim_kpi_gain')}</div><div class="kpi-value ${count===0?'teal':totalGain>=0?'green':'red'}">${count>0?(totalGain>=0?'+':'')+fmtEur(totalGain):'—'}</div><div class="kpi-sub">${T('tr_history').toLowerCase()}</div></div><div class="kpi k-blue"><div class="kpi-label">${T('sim_kpi_new')}</div><div class="kpi-value blue">${count>0?fmtEur(totalCur+totalGain):'—'}</div><div class="kpi-sub">${T('sim_fill_hint').slice(0,20)}…</div></div>`;
+  document.getElementById('sim-top-list').innerHTML=gainList.slice(0,5).map((g,i)=>{const col=PAL[i%PAL.length],ini=g.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'?';return`<div class="sim-top-row"><div class="perf-ico" style="background:${col};color:#000;width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:800;flex-shrink:0">${ini}</div><span class="sim-top-sym">${g.ticker}</span><span class="mono ${g.gain>=0?'pos':'neg'}">${g.upside>=0?'+':''}${g.upside.toFixed(1)}%</span><span class="mono ${g.gain>=0?'pos':'neg'}" style="margin-left:auto">${sign(g.gain)+fmtEur(g.gain)}</span></div>`;}).join('');
+}
+
+/* ═══════════════════════════════════════════════════════
+   TRADES / VERKOPEN
+════════════════════════════════════════════════════════ */
+function addTrade(){
+  const ticker=(document.getElementById('tr-ticker').value||'').trim().toUpperCase();
+  const date=document.getElementById('tr-date').value;
+  const shares=parseFloat(document.getElementById('tr-shares').value);
+  const currency=(document.getElementById('tr-currency')||{value:'EUR'}).value||'EUR';
+  const sellPrice=parseFloat(String(document.getElementById('tr-sell').value).replace(',','.'));
+  const buyPrice=parseFloat(String(document.getElementById('tr-buy').value).replace(',','.'));
+  const sector=(document.getElementById('tr-sector').value||'').trim();
+  if(!ticker||!date||isNaN(shares)||shares<=0||isNaN(sellPrice)||sellPrice<=0||isNaN(buyPrice)||buyPrice<=0){
+    alert(LANG==='en'?'Please fill in all required fields (ticker, date, shares, sell price, buy price).':LANG==='de'?'Bitte alle Pflichtfelder ausfüllen.':LANG==='es'?'Por favor, rellena todos los campos obligatorios.':LANG==='it'?'Compila tutti i campi obbligatori.':'Vul alle verplichte velden in (ticker, datum, aandelen, verkoopkoers, aankoopkoers).');
+    return;
+  }
+  // Convert to EUR if needed
+  const rate=getEurUsdRate();
+  const toEur=v=>currency==='EUR'?v:v*rate;
+  const sellEur=toEur(sellPrice);
+  const buyEur=toEur(buyPrice);
+  TRADES.push({id:Date.now(),ticker,date,shares,sellPrice:sellEur,buyPrice:buyEur,sector,currency,realizedPnl:(sellEur-buyEur)*shares,returnPct:(sellEur-buyEur)/buyEur*100,totalSell:sellEur*shares});
+  TRADES.sort((a,b)=>new Date(b.date)-new Date(a.date));
+  saveTRD();clearTradeForm();renderTrades();renderKPIOverview();
+}
+function clearTradeForm(){
+  ['tr-ticker','tr-shares','tr-sell','tr-buy','tr-sector'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('tr-date').value=new Date().toISOString().split('T')[0];
+  const cur=document.getElementById('tr-currency');if(cur)cur.value='USD';
+}
+function deleteTrade(id){TRADES=TRADES.filter(tr=>tr.id!==id);saveTRD();renderTrades();renderKPIOverview();if(currentTab==='overview')renderPerformanceTimeline();}
+function confirmClearTrades(){if(confirm(T('tr_clear_all').replace('✕ ','')+' — '+T('tr_no_trades'))){TRADES=[];saveTRD();renderTrades();renderKPIOverview();}}
+function renderTrades(){
+  const count=TRADES.length;
+  const tc=document.getElementById('trades-count');if(tc)tc.textContent=count;
+  const empty=document.getElementById('trades-empty');if(empty)empty.style.display=count===0?'block':'none';
+  const realized=TRADES.reduce((s,tr)=>s+(tr.realizedPnl||0),0);
+  const totalSell=TRADES.reduce((s,tr)=>s+(tr.totalSell||0),0);
+  const unique=new Set(TRADES.map(tr=>tr.ticker)).size;
+  const best=count?[...TRADES].sort((a,b)=>b.realizedPnl-a.realizedPnl)[0]:null;
+  const winCount=TRADES.filter(tr=>tr.realizedPnl>0).length;
+  document.getElementById('kpi-trades').innerHTML=`<div class="kpi k-${realized>=0?'green':'red'}"><div class="kpi-label">${T('ts_total_label')}</div><div class="kpi-value ${realized>=0?'green':'red'}">${realized>=0?'+':''}${fmtEur(realized)}</div><div class="kpi-sub">${count} ${T('tr_history').toLowerCase()}</div></div><div class="kpi k-blue"><div class="kpi-label">${T('col_total_sell')}</div><div class="kpi-value blue">${fmtEur(totalSell)}</div><div class="kpi-sub">${unique} tickers</div></div><div class="kpi k-amber"><div class="kpi-label">${T('ts_best')}</div><div class="kpi-value amber">${best?fmtEur(best.realizedPnl):'—'}</div><div class="kpi-sub">${best?best.ticker:'—'}</div></div><div class="kpi k-${count&&winCount/count>=.5?'green':'red'}"><div class="kpi-label">${T('kpi_winrate')}</div><div class="kpi-value ${count&&winCount/count>=.5?'green':'red'}">${count?Math.round(winCount/count*100):0}%</div><div class="kpi-sub">${winCount} ${T('kpi_win')} · ${count-winCount} ${T('kpi_los')}</div></div><div class="kpi k-purple"><div class="kpi-label">${T('kpi_fx')}</div><div class="kpi-value purple">${count?((TRADES.reduce((s,tr)=>s+tr.returnPct,0)/count)).toFixed(1)+'%':'—'}</div><div class="kpi-sub">${T('kpi_totret')}</div></div>`;
+  const dateLocale=LANG==='en'?'en-GB':LANG==='de'?'de-DE':LANG==='es'?'es-ES':LANG==='it'?'it-IT':'nl-BE';
+  document.getElementById('trades-body').innerHTML=TRADES.map(tr=>{
+    const col=PAL[Math.abs((tr.ticker.charCodeAt(0)||0)+(tr.ticker.charCodeAt(1)||0))%PAL.length];
+    const ini=tr.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'??';
+    const rc=tr.realizedPnl>=0?'pos':'neg';
+    const dateStr=new Date(tr.date+'T12:00:00').toLocaleDateString(dateLocale,{day:'2-digit',month:'short',year:'numeric'});
+    const curFlag={USD:'🇺🇸',EUR:'🇪🇺',GBP:'🇬🇧'}[tr.currency||'EUR']||'';
+    const curBadge=tr.currency&&tr.currency!=='EUR'?`<span style="background:rgba(34,197,94,.12);color:var(--green);font-size:.6rem;padding:1px 5px;border-radius:4px;font-weight:700;margin-left:4px">${curFlag}${tr.currency}</span>`:'';
+    return`<tr><td><div class="ticker-cell"><div class="t-ico" style="background:${col};color:#000">${ini}</div><div><div class="t-sym">${tr.ticker}${curBadge}</div><div class="t-ind">${tr.sector||''}</div></div></div></td><td class="mono" style="color:var(--muted)">${dateStr}</td><td class="mono">${tr.shares}</td><td class="mono">${fmtNum(tr.buyPrice)}</td><td class="mono">${fmtNum(tr.sellPrice)}</td><td class="mono">${fmtEur(tr.totalSell)}</td><td class="mono ${rc}">${tr.realizedPnl>=0?'+':''}${fmtEur(tr.realizedPnl)}</td><td class="mono ${rc}">${tr.returnPct>=0?'+':''}${tr.returnPct.toFixed(2)}%</td><td><button class="del-btn" onclick="deleteTrade(${tr.id})">✕</button></td></tr>`;
+  }).join('');
+  // Sidebar best
+  const top5=[...TRADES].sort((a,b)=>b.realizedPnl-a.realizedPnl).slice(0,5);
+  document.getElementById('ts-best').innerHTML=top5.length?top5.map((tr,i)=>{const col=PAL[i%PAL.length],ini=tr.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'?';const ds=new Date(tr.date+'T12:00:00').toLocaleDateString(dateLocale,{day:'2-digit',month:'short'});return`<div class="ts-row"><div class="perf-ico" style="background:${col};color:#000;width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:800;flex-shrink:0">${ini}</div><span class="ts-sym">${tr.ticker}</span><span class="ts-detail">${ds}</span><span class="mono ${tr.realizedPnl>=0?'pos':'neg'}">${tr.realizedPnl>=0?'+':''}${fmtEur(tr.realizedPnl)}</span></div>`}).join(''):`<div style="color:var(--muted);font-size:.78rem;padding:8px 0">${T('tr_no_trades')}</div>`;
+  // Sidebar per ticker
+  const byT={};TRADES.forEach(tr=>{if(!byT[tr.ticker])byT[tr.ticker]={pnl:0,n:0};byT[tr.ticker].pnl+=tr.realizedPnl;byT[tr.ticker].n++;});
+  document.getElementById('ts-per-ticker').innerHTML=Object.entries(byT).sort((a,b)=>b[1].pnl-a[1].pnl).length?Object.entries(byT).sort((a,b)=>b[1].pnl-a[1].pnl).map(([ticker,d],i)=>{const col=PAL[i%PAL.length],ini=ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'?';return`<div class="ts-row"><div class="perf-ico" style="background:${col};color:#000;width:24px;height:24px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.55rem;font-weight:800;flex-shrink:0">${ini}</div><span class="ts-sym">${ticker}</span><span class="ts-detail">${d.n}x</span><span class="mono ${d.pnl>=0?'pos':'neg'}">${d.pnl>=0?'+':''}${fmtEur(d.pnl)}</span></div>`}).join(''):`<div style="color:var(--muted);font-size:.78rem;padding:8px 0">${T('tr_no_trades')}</div>`;
+  // Summary card
+  const tv=document.getElementById('ts-total');if(tv){tv.textContent=(realized>=0?'+':'')+fmtEur(realized);tv.style.color=realized>=0?'var(--green)':'var(--red)';}
+  const tsub=document.getElementById('ts-sub');if(tsub)tsub.textContent=count>0?`${count} ${T('tr_history').toLowerCase()} · ${unique} tickers`:'';
+}
+
+/* ═══════════════════════════════════════════════════════
+   PDF RAPPORT
+════════════════════════════════════════════════════════ */
+/* ═══ GOOGLE SHEETS SYNC ══════════════════════════════════ */
+const SHEETS_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vSG0OamquYkKun4JkOfipZBYp8q9tibn6jEJeLHOJ2htm1yCZfuIsUCNNP5SIVzqtW21QKTMYF3UTBS/pub?gid=0&single=true&output=csv';
+const CORS_PROXIES=[
+  url=>`https://corsproxy.io/?${encodeURIComponent(url)}`,
+  url=>`https://api.allorigins.win/raw?url=${encodeURIComponent(url)}`,
+];
+
+async function fetchWithFallback(url){
+  // Try direct first
+  try{
+    const r=await fetch(url+'&t='+Date.now(),{cache:'no-store'});
+    if(r.ok){const t=await r.text();if(t&&!t.includes('<!DOCTYPE'))return t;}
+  }catch(e){}
+  // Try each proxy
+  for(const proxy of CORS_PROXIES){
+    try{
+      const r=await fetch(proxy(url+'&t='+Date.now()),{cache:'no-store'});
+      if(r.ok){const t=await r.text();if(t&&!t.includes('<!DOCTYPE'))return t;}
+    }catch(e){}
+  }
+  throw new Error('Alle verbindingspogingen mislukt');
+}
+
+async function syncGoogleSheet(){
+  const btn=document.getElementById('sync-btn');
+  const icon=document.getElementById('sync-icon');
+  const lbl=document.getElementById('sync-lbl');
+  if(icon)icon.style.animation='spin .8s linear infinite';
+  if(lbl)lbl.textContent='Laden…';
+  if(btn)btn.style.pointerEvents='none';
+  try{
+    const text=await fetchWithFallback(SHEETS_URL);
+    loadData(text);
+    if(lbl)lbl.textContent='✓ Gesynchroniseerd';
+    if(btn)btn.style.background='rgba(34,197,94,.22)';
+    setTimeout(()=>{
+      if(lbl)lbl.textContent='Sync';
+      if(btn){btn.style.background='rgba(34,197,94,.1)';btn.style.pointerEvents='';}
+    },3000);
+  }catch(e){
+    console.error('Sync fout:',e);
+    if(lbl)lbl.textContent='Fout ✕';
+    if(btn)btn.style.borderColor='rgba(239,68,68,.5)';
+    setTimeout(()=>{
+      if(lbl)lbl.textContent='Sync';
+      if(btn){btn.style.borderColor='rgba(34,197,94,.4)';btn.style.background='rgba(34,197,94,.1)';btn.style.pointerEvents='';}
+    },3000);
+  }finally{
+    if(icon)icon.style.animation='';
+  }
+}
+
+// Auto-sync on page load
+window.addEventListener('load',()=>setTimeout(syncGoogleSheet,500));
+
+/* ═══ FILE HANDLING ══════════════════════════════════════ */
+function loadFile(file){
+  if(!file)return;
+  if(!file.name.toLowerCase().endsWith('.csv')){alert(T('tr_no_trades'));return;}
+  const fr=new FileReader();
+  fr.onload=e=>loadData(e.target.result);
+  fr.readAsText(file,'UTF-8');
+}
+document.getElementById('file-input').addEventListener('change',e=>loadFile(e.target.files[0]));
+document.addEventListener('dragover',e=>e.preventDefault());
+document.addEventListener('drop',e=>{e.preventDefault();loadFile(e.dataTransfer.files[0]);});
+const db=document.getElementById('drop-big');
+['dragenter','dragover'].forEach(ev=>db.addEventListener(ev,e=>{e.preventDefault();db.style.background='rgba(59,130,246,.22)';}));
+['dragleave','drop'].forEach(ev=>db.addEventListener(ev,e=>{e.preventDefault();db.style.background='';}));
+window.addEventListener('resize',()=>{if(ALL.length&&currentTab==='overview'){renderHist();renderPerformanceTimeline();renderAlloc();}});
+
+/* ═══ BUY PLAN ═══════════════════════════════════════════ */
+const BP_DEFAULT=[
+  {id:1, ticker:'IREN', currency:'USD',shares:25, buy1:46,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:2, ticker:'XPEV', currency:'USD',shares:360,buy1:14.5,buy2:12, buy3:10, done:[],note:''},
+  {id:3, ticker:'HIMS', currency:'USD',shares:750,buy1:10,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:4, ticker:'NVO',  currency:'USD',shares:150,buy1:31,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:5, ticker:'CELH', currency:'USD',shares:200,buy1:27,  buy2:20, buy3:15, done:[],note:''},
+  {id:6, ticker:'ELF',  currency:'USD',shares:65, buy1:46,  buy2:0,  buy3:0,  done:[],note:'Eerste tranche'},
+  {id:7, ticker:'ELF',  currency:'USD',shares:280,buy1:31,  buy2:0,  buy3:0,  done:[],note:'Tweede tranche'},
+  {id:8, ticker:'SE',   currency:'USD',shares:20, buy1:90,  buy2:75, buy3:60, done:[],note:''},
+  {id:9, ticker:'LAC',  currency:'USD',shares:400,buy1:4.87,buy2:0,  buy3:0,  done:[],note:''},
+  {id:10,ticker:'SOUN', currency:'USD',shares:250,buy1:7.45,buy2:0,  buy3:0,  done:[],note:''},
+  {id:11,ticker:'RBLX', currency:'USD',shares:45, buy1:39,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:12,ticker:'CAVA', currency:'USD',shares:75, buy1:69,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:13,ticker:'CRWV', currency:'USD',shares:20, buy1:112, buy2:90, buy3:0,  done:[],note:''},
+  {id:14,ticker:'RDW',  currency:'USD',shares:100,buy1:18,  buy2:15, buy3:0,  done:[],note:''},
+  {id:15,ticker:'NKE',  currency:'USD',shares:65, buy1:38,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:16,ticker:'NU',   currency:'USD',shares:300,buy1:10.5,buy2:0,  buy3:0,  done:[],note:''},
+  {id:17,ticker:'MDA',  currency:'USD',shares:100,buy1:15,  buy2:0,  buy3:0,  done:[],note:''},
+  {id:18,ticker:'NOW',  currency:'USD',shares:60, buy1:51,  buy2:45, buy3:40, done:[],note:''},
+];
+
+let BUYPLAN=(()=>{
+  try{
+    const s=localStorage.getItem('jegr_buyplan');
+    if(s!==null)return JSON.parse(s); // user has saved data (even empty array)
+    // First time: seed with defaults and immediately save
+    const defaults=JSON.parse(JSON.stringify(BP_DEFAULT));
+    localStorage.setItem('jegr_buyplan',JSON.stringify(defaults));
+    return defaults;
+  }catch(e){return JSON.parse(JSON.stringify(BP_DEFAULT));}
+})();
+const saveBP=()=>{try{localStorage.setItem('jegr_buyplan',JSON.stringify(BUYPLAN));}catch(e){}};
+
+let _bpEditId=null; // track which item is being edited
+
+function editBuyPlan(id){
+  const item=BUYPLAN.find(b=>b.id===id);if(!item)return;
+  _bpEditId=id;
+  document.getElementById('bp-ticker').value=item.ticker;
+  document.getElementById('bp-currency').value=item.currency||'USD';
+  document.getElementById('bp-shares').value=item.shares||'';
+  document.getElementById('bp-buy1').value=item.buy1||'';
+  document.getElementById('bp-buy2').value=item.buy2||'';
+  document.getElementById('bp-buy3').value=item.buy3||'';
+  document.getElementById('bp-note').value=item.note||'';
+  // Update button to show "Opslaan"
+  const addBtn=document.querySelector('[onclick="addBuyPlan()"]');
+  if(addBtn){addBtn.innerHTML='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 21H5a2 2 0 01-2-2V5a2 2 0 012-2h11l5 5v11a2 2 0 01-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg> Opslaan';}
+  // Scroll to form
+  document.querySelector('#view-watchlist .card').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function getEurUsdRate(){
+  if(typeof KPIS!=='undefined'){const r=eu(KPIS['EUR/USD Rate']||KPIS['EUR/USD']||0);if(r>0.5&&r<3)return r;}
+  return 1.08;
+}
+
+function clearBpForm(){
+  ['bp-ticker','bp-note'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  ['bp-shares','bp-buy1','bp-buy2','bp-buy3'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  const c=document.getElementById('bp-currency');if(c)c.value='USD';
+  _bpEditId=null;
+  const addBtn=document.querySelector('[onclick="addBuyPlan()"]');
+  if(addBtn){addBtn.innerHTML='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> Toevoegen';}
+}
+
+function addBuyPlan(){
+  const ticker=(document.getElementById('bp-ticker').value||'').toUpperCase().trim();
+  if(!ticker){alert('Vul minstens een ticker in.');return;}
+  const currency=document.getElementById('bp-currency').value||'USD';
+  const shares=parseFloat(document.getElementById('bp-shares').value)||0;
+  const buy1=parseFloat(document.getElementById('bp-buy1').value)||0;
+  const buy2=parseFloat(document.getElementById('bp-buy2').value)||0;
+  const buy3=parseFloat(document.getElementById('bp-buy3').value)||0;
+  const note=(document.getElementById('bp-note').value||'').trim();
+
+  if(_bpEditId!==null){
+    // Edit mode — update existing item
+    const idx=BUYPLAN.findIndex(b=>b.id===_bpEditId);
+    if(idx>-1){BUYPLAN[idx]={...BUYPLAN[idx],ticker,currency,shares,buy1,buy2,buy3,note};}
+    _bpEditId=null;
+    // Reset button
+    const addBtn=document.querySelector('[onclick="addBuyPlan()"]');
+    if(addBtn){addBtn.innerHTML='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg> Toevoegen';}
+  }else{
+    BUYPLAN.push({id:Date.now(),ticker,currency,shares,buy1,buy2,buy3,done:[],note});
+  }
+  saveBP();clearBpForm();renderBuyPlan();
+}
+
+function deleteBuyPlan(id){
+  BUYPLAN=BUYPLAN.filter(b=>b.id!==id);
+  saveBP();renderBuyPlan();
+}
+
+function confirmClearBuyPlan(){
+  if(confirm('Alle Buy Plan posities wissen?')){BUYPLAN=[];saveBP();renderBuyPlan();}
+}
+
+function toggleTranche(id,n){
+  const item=BUYPLAN.find(b=>b.id===id);if(!item)return;
+  if(item.done.includes(n))item.done=item.done.filter(x=>x!==n);
+  else item.done.push(n);
+  saveBP();renderBuyPlan();
+}
+
+function renderBuyPlan(){
+  const tbody=document.getElementById('bp-body');
+  const empty=document.getElementById('bp-empty');
+  const countEl=document.getElementById('bp-count');
+  if(!tbody)return;
+  if(countEl)countEl.textContent=BUYPLAN.length;
+  if(!BUYPLAN.length){if(empty)empty.style.display='flex';tbody.innerHTML='';renderBuyPlanKPIs();return;}
+  if(empty)empty.style.display='none';
+  const rate=getEurUsdRate();
+  const PAL_BP=['#3b82f6','#2dd4bf','#a78bfa','#f59e0b','#22c55e','#ef4444','#ec4899','#8b5cf6','#06b6d4','#84cc16','#f97316','#14b8a6','#6366f1','#eab308','#10b981','#f43f5e','#3b82f6','#2dd4bf'];
+
+  tbody.innerHTML=BUYPLAN.map((b,i)=>{
+    const buys=[b.buy1,b.buy2,b.buy3].filter(x=>x>0);
+    const avgBuy=buys.length?buys.reduce((s,x)=>s+x,0)/buys.length:0;
+    const totalMunt=avgBuy*b.shares;
+    const totalEur=b.currency==='EUR'?totalMunt:totalMunt/rate;
+    const fmtP=v=>v>0?v.toLocaleString('nl-BE',{minimumFractionDigits:2,maximumFractionDigits:2}):'—';
+    const fmtT=v=>v>0?'€ '+Math.round(v).toLocaleString('nl-BE'):'—';
+    const fmtM=v=>v>0?(b.currency+' '+Math.round(v).toLocaleString('nl-BE')):'—';
+    const col=PAL_BP[i%PAL_BP.length];
+    const ini=b.ticker.replace(/[^A-Za-z]/g,'').slice(0,3).toUpperCase()||'?';
+    const curFlag={USD:'🇺🇸',EUR:'🇪🇺',GBP:'🇬🇧'}[b.currency]||'';
+    const curBadge=`<span style="background:rgba(34,197,94,.12);color:var(--green);font-size:.63rem;padding:2px 7px;border-radius:5px;font-weight:700;font-family:var(--mono)">${curFlag} ${b.currency}</span>`;
+
+    const buyCell=n=>{
+      const val=b['buy'+n];
+      if(!val)return`<td style="color:var(--muted);text-align:center">—</td>`;
+      const isDone=b.done.includes(n);
+      return`<td style="font-family:var(--mono);font-size:.78rem;${isDone?'text-decoration:line-through;color:var(--muted)':''}">${fmtP(val)}</td>`;
+    };
+
+    const trancheBtns=[1,2,3].filter(n=>b['buy'+n]>0).map(n=>{
+      const isDone=b.done.includes(n);
+      return`<button onclick="toggleTranche(${b.id},${n})" title="Tranche ${n} ${isDone?'ongedaan maken':'markeren als uitgevoerd'}" style="width:26px;height:26px;border-radius:50%;border:2px solid ${isDone?'var(--green)':'var(--border)'};background:${isDone?'var(--green)':'transparent'};color:${isDone?'#000':'var(--muted)'};font-size:.65rem;font-weight:700;cursor:pointer;transition:all .15s">${isDone?'✓':n}</button>`;
+    }).join('');
+
+    const donePct=buys.length?Math.round(b.done.length/buys.length*100):0;
+    const progressBar=buys.length?`<div style="width:100%;height:3px;background:var(--surf2);border-radius:2px;margin-top:5px"><div style="width:${donePct}%;height:100%;background:var(--green);border-radius:2px;transition:width .3s"></div></div>`:'';
+
+    return`<tr style="${b.done.length===buys.length&&buys.length>0?'opacity:.55':''}">
+      <td><div class="ticker-cell"><div class="t-ico" style="background:${col}22;color:${col}">${ini}</div><span class="t-sym">${b.ticker}</span></div></td>
+      <td>${curBadge}</td>
+      <td style="font-family:var(--mono);font-size:.78rem">${b.shares||'—'}</td>
+      ${buyCell(1)}${buyCell(2)}${buyCell(3)}
+      <td style="font-family:var(--mono);font-size:.78rem">${fmtM(totalMunt)}</td>
+      <td style="font-family:var(--mono);font-size:.82rem;color:var(--teal);font-weight:600">${fmtT(totalEur)}</td>
+      <td><div style="display:flex;gap:5px;align-items:center">${trancheBtns}</div>${progressBar}</td>
+      <td style="font-size:.72rem;color:var(--muted);max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="${b.note}">${b.note||'—'}</td>
+      <td style="white-space:nowrap">
+        <button class="del-btn" onclick="editBuyPlan(${b.id})" title="Bewerken" style="color:var(--blue)">✎</button>
+        <button class="del-btn" onclick="deleteBuyPlan(${b.id})" title="Verwijderen">✕</button>
+      </td>
+    </tr>`;
+  }).join('');
+
+  const totalEurAll=BUYPLAN.reduce((s,b)=>{
+    const buys=[b.buy1,b.buy2,b.buy3].filter(x=>x>0);
+    const avg=buys.length?buys.reduce((a,x)=>a+x,0)/buys.length:0;
+    const tot=avg*b.shares;
+    return s+(b.currency==='EUR'?tot:tot/rate);
+  },0);
+  const totalUsdAll=BUYPLAN.reduce((s,b)=>{
+    const buys=[b.buy1,b.buy2,b.buy3].filter(x=>x>0);
+    const avg=buys.length?buys.reduce((a,x)=>a+x,0)/buys.length:0;
+    return s+avg*b.shares;
+  },0);
+  tbody.innerHTML+=`<tr style="border-top:2px solid var(--border);background:var(--surf2)">
+    <td colspan="6" style="text-align:right;color:var(--muted);font-size:.72rem;padding-right:12px;font-weight:600">TOTAAL</td>
+    <td style="font-family:var(--mono);font-size:.82rem;font-weight:700">USD ${Math.round(totalUsdAll).toLocaleString('nl-BE')}</td>
+    <td style="font-family:var(--mono);font-size:.82rem;font-weight:700;color:var(--teal)">€ ${Math.round(totalEurAll).toLocaleString('nl-BE')}</td>
+    <td colspan="3"></td>
+  </tr>`;
+
+  renderBuyPlanKPIs();
+}
+
+function renderBuyPlanKPIs(){
+  const el=document.getElementById('kpi-watchlist');if(!el)return;
+  const rate=getEurUsdRate();
+  const total=BUYPLAN.length;
+  const totalEur=BUYPLAN.reduce((s,b)=>{
+    const buys=[b.buy1,b.buy2,b.buy3].filter(x=>x>0);
+    const avg=buys.length?buys.reduce((a,x)=>a+x,0)/buys.length:0;
+    return s+(b.currency==='EUR'?avg*b.shares:avg*b.shares/rate);
+  },0);
+  const doneTranches=BUYPLAN.reduce((s,b)=>s+b.done.length,0);
+  const totalTranches=BUYPLAN.reduce((s,b)=>s+[b.buy1,b.buy2,b.buy3].filter(x=>x>0).length,0);
+  el.innerHTML=`
+    <div class="kpi k-teal"><div class="kpi-label">POSITIES</div><div class="kpi-value" style="color:var(--teal)">${total}</div><div class="kpi-sub">in buy plan</div></div>
+    <div class="kpi k-green"><div class="kpi-label">TOTAAL GEPLAND</div><div class="kpi-value green">€ ${Math.round(totalEur).toLocaleString('nl-BE')}</div><div class="kpi-sub">gem. instapprijs × aandelen</div></div>
+    <div class="kpi k-blue"><div class="kpi-label">TRANCHES UITGEVOERD</div><div class="kpi-value blue">${doneTranches}/${totalTranches}</div><div class="kpi-sub">${totalTranches>0?Math.round(doneTranches/totalTranches*100):0}% afgewerkt</div></div>
+  `;
+}
+
+/* ═══ CONFETTI ═══════════════════════════════════════════ */
+function launchConfetti(){
+  const canvas=document.getElementById('confetti-canvas');
+  if(!canvas)return;
+  const ctx=canvas.getContext('2d');
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+  canvas.style.opacity='1';
+  const colors=['#3b82f6','#22c55e','#f59e0b','#a78bfa','#2dd4bf','#ef4444','#fff'];
+  const particles=Array.from({length:120},()=>({
+    x:Math.random()*canvas.width,
+    y:-10-Math.random()*40,
+    r:Math.random()*5+3,
+    d:Math.random()*80+60,
+    color:colors[Math.floor(Math.random()*colors.length)],
+    tilt:Math.random()*10-5,
+    tiltAngle:0,
+    tiltSpeed:Math.random()*.07+.05,
+    vx:(Math.random()-.5)*2,
+    vy:Math.random()*3+2,
+    opacity:1
+  }));
+  let frame=0;
+  function draw(){
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    particles.forEach(p=>{
+      p.tiltAngle+=p.tiltSpeed;
+      p.x+=p.vx+Math.sin(frame/20)*0.5;
+      p.y+=p.vy;
+      p.tilt=Math.sin(p.tiltAngle)*12;
+      if(frame>80)p.opacity=Math.max(0,p.opacity-0.012);
+      ctx.save();
+      ctx.globalAlpha=p.opacity;
+      ctx.beginPath();
+      ctx.ellipse(p.x+p.tilt,p.y,p.r,p.r*0.5,p.tiltAngle,0,Math.PI*2);
+      ctx.fillStyle=p.color;
+      ctx.fill();
+      ctx.restore();
+    });
+    frame++;
+    if(frame<160)requestAnimationFrame(draw);
+    else{canvas.style.opacity='0';setTimeout(()=>ctx.clearRect(0,0,canvas.width,canvas.height),500);}
+  }
+  draw();
+}
+
+/* ═══ THEME TOGGLE ════════════════════════════════════════ */
+let THEME=(()=>{try{return localStorage.getItem('jegr_theme')||'dark';}catch(e){return 'dark';}})();
+function applyTheme(){
+  if(THEME==='light'){document.body.classList.add('light');document.getElementById('theme-icon-moon').style.display='none';document.getElementById('theme-icon-sun').style.display='block';}
+  else{document.body.classList.remove('light');document.getElementById('theme-icon-moon').style.display='block';document.getElementById('theme-icon-sun').style.display='none';}
+  try{localStorage.setItem('jegr_theme',THEME);}catch(e){}
+}
+function toggleTheme(){THEME=THEME==='dark'?'light':'dark';applyTheme();}
+
+/* ═══ INIT ════════════════════════════════════════════════ */
+(function init(){
+  try{document.getElementById('lang-select').value=LANG;}catch(e){}
+  applyTheme();
+  // highlight correct lang btn on welcome
+  document.querySelectorAll('.lang-btn').forEach(b=>{
+    if(b.getAttribute('onclick')&&b.getAttribute('onclick').includes(`'${LANG}'`))b.classList.add('active');
+    else b.classList.remove('active');
+  });
+  applyLang();
+  document.getElementById('tr-date').value=new Date().toISOString().split('T')[0];
+  if(TRADES.length)renderTrades();
+  renderBuyPlan();
+})();
+</script>
+<!-- MOBILE BOTTOM TAB BAR -->
+<nav id="mobile-tabs">
+  <button class="mtab active" onclick="mobileSwitchTab('overview',this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+    Overzicht
+  </button>
+  <button class="mtab" onclick="mobileSwitchTab('geo',this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20M12 2a15.3 15.3 0 000 20"/></svg>
+    Geo
+  </button>
+  <button class="mtab" onclick="mobileSwitchTab('sim',this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+    Doelen
+  </button>
+  <button class="mtab" onclick="mobileSwitchTab('trades',this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+    Trades
+  </button>
+  <button class="mtab" onclick="mobileSwitchTab('watchlist',this)">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M3 21v-2a9 9 0 0 1 18 0v2"/><line x1="12" y1="15" x2="12" y2="21"/><line x1="9" y1="18" x2="15" y2="18"/></svg>
+    Buy Plan
+  </button>
+</nav>
+
+</body>
+</html>
